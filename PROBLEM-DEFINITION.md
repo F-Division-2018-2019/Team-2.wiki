@@ -9,6 +9,6 @@
  **Users**- Interior Wall Designers, Wall Artists. 
 
 ###  Need Statement By The Client
-There's a need of designing interior wall. A machine is needed which designs Interior wall
+There's a need of designing interior wall. A machine is required which designs interior wall.
 
 ## Enquiry with the client
