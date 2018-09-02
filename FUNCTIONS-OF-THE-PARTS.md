@@ -13,6 +13,7 @@
            spin. DC motors are widely used in speed and direction control because control of these motors are easier than 
            other motors. The motion of a C motors is controlled using a DC drive. DC drive changes the speed and direction 
            of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
+* IR sensor : 
 * Gearbox: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
 * Chain and Sprocket : It is also power transmitting device. it is used for up and down motion of spray gun which is mounted 
