@@ -13,4 +13,4 @@ The development of service robots became popular recently due to fact that the s
 
 The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end effector pay load of 30kg.It is mounted on 3 wheeled mobile robot which gives another 3 DOF.The platform moves between work stations and at each one it displays four stabilizing legs.The robot arm used is the s-700 model made by General Motors,of 500kg weight.
 
-
+LINK-www.arseam.com
