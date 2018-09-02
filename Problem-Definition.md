@@ -2,7 +2,7 @@
 ## Introduction
 * **Need statement**- Interior Wall Designing Robot
 
-* **Designers**-Abhishek Baloji(619),Gururaj(),Kavya,
+* **Designers**-Abhishek Baloji(619),Gururaj Anandashetti(610),Kavya,Rohini()
 
 **client**-Sanjeev Kavale
 
