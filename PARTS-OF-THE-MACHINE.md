@@ -10,5 +10,7 @@ Following parts are required to construct the machine
 * Solenoid valve
 * Sprocket and chain
 * Flow control valve
-* Gear box
-* shaft
+* Geared motor 
+* Shaft
+* clamps and bearings
+
