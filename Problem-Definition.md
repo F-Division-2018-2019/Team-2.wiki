@@ -1,11 +1,14 @@
 # Problem Definition
 ## Introduction
 * **Need statement**- Interior Wall Designing Robot
+
 * **Designers**-Abhishek Baloji(619),Gururaj(),Kavya,
+
 **client**-Sanjeev Kavale
+
 **Users**-Interior Wall Designers, Wall Artists. 
 
 ###  Need Statement By The Client
-There's a need to design interior wall. A machine is needed which designs Interior wall
+There's a need of designing interior wall. A machine is needed which designs Interior wall
 
 ## Enquiry with the client
