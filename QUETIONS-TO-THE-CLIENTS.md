@@ -11,7 +11,7 @@
 |8.|What shape and materials can the machine be made of?|Constraints|
 |9.|What are the other features expected?|Objective|
 |10.|What all kinds of designs should the machine do?|Function|
-|11.| Should the machine has to store the paints?|Function|
+|11.| Should the machine has to store the paints?|objective|
 |12.| should it display the time taken to complete the process?|Function|
 |13.| Should the machine has to work through electricity or use some kind of fuel?|Objective|
 |14.| How many pens you want the machine to use?|Constraints|
