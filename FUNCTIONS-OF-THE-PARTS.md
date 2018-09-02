@@ -13,7 +13,7 @@
            spin. DC motors are widely used in speed and direction control because control of these motors are easier than 
            other motors. The motion of a C motors is controlled using a DC drive. DC drive changes the speed and direction 
            of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
-* IR sensor : 
+* IR sensor : IR(infrared) is th typical light source being used in thye sensor for robot to detect opaque object. in this nproject, no programmimg, controller and soldering are required. th basic principle of IR sensor is based on an IR emitter and IR recive. IR emitter will emit infrared continously whn powr is supplie to it. on the hand, the IR reciveer will be connected and prform the task of a voltage divider. IR reciever can be imagine as a transistor with its base currnt determine by the intensity of IR lighrt recieved.
 * Gearbox: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
 * Chain and Sprocket : It is also power transmitting device. it is used for up and down motion of spray gun which is mounted 
