@@ -12,3 +12,12 @@
 There's a need of designing interior wall. A machine is required which designs interior wall.
 
 ## Enquiry with the client
+
+##Survey
+Sr. no|From survey|Objective |
+------|-----------|----------|
+01|Material of making|wet resistant, light weighted|
+02|Designs|circular, spiral, zig-zag etc. |
+03|Colouring pens|multicolours,should give constant colours, ink should not spread|
+
+
