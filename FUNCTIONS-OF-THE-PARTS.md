@@ -1,8 +1,18 @@
 # FUNCTIONS OF THE PARTS
-* Frame   : it is a base on which whole structure is mounted. Material for frame is mild steel. Square pipe are used for 
-            constructing frame.
-* Wheels : It is a rotary device used for forward and backward motion of robot. It is made up of nylon.
-* Motor  : it is electric DC motor of 12V. It is used to drive gearbox. there are 2 motors used.
+* Frame   : It is a base on which whole structure is mounted. The frame stand is steel welded in such a way tat it can 
+           carry the entire robot with the control unit, battery an DC motor in the mobile platform and the IR sensor, 
+           solenoid valve and the spray gun in the roller shaft. Square pipe are used for constructing frame.
+* Wheels : It is a rotary device used for forward and backward motion of robot. It is made up of nylon.Four wheels are 
+           attached to the frame stand in order to move the robot in directions specified. the movement of these wheels 
+           are controlled by the dc motor rotation which is controlled by the micro controller. since it is obvious that 
+           if either the movement of front or back wheels are controlled automatically the movement of the back wheels are 
+           controlled sing the DC motor such that the movement of entire robot is controlled. 
+* Motor  : it is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. 
+           These devices transform electrical energy into mechanical energy. The basic principle of dc motor is same as 
+           electric motor in general, the magnetic interactions between the rotor and the stator that will generate the 
+           spin. DC motors are widely used in speed and direction control because control of these motors are easier than 
+           other motors. The motion of a C motors is controlled using a DC drive. DC drive changes the speed and direction 
+           of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
 * Gearbox: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
 * Chain and Sprocket : It is also power transmitting device. it is used for up and down motion of spray gun which is mounted 
