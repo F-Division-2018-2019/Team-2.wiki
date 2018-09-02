@@ -29,3 +29,21 @@ LINKS-1.manufacturingstories.com
 ![](https://www.researchgate.net/publication/258396513/figure/fig3/AS:320559842906128@1453438830268/a-The-part-of-generated-gun-path-of-the-workpiece-b-Robotic-spray-painting.png)
 
 SPRAY PAINTING MACHINE WORKS ON ELECTRICITY.IT IS USED TO PAINT CARS,SMALL PORTION OF WALLS.THE MAIN BODY PART IS FIXED ON SLIDER WHICH ALLOWS MOVEMENT FOR THE MACHINE. MANY DIFFERENT COLOURS OF SPRAYS CAN BE USED.AT A TIME A MACHINE CAN SPRAY MORE THAN ONE COLOUR,IT HAS REDUCED THE WORKS OF LABOURS IN MANY FACTORIES.
+
+
+# PARTS OF THE MACHINE
+
+Following parts are required to construct the machine
+* Frame stand
+* Wheels
+* DC Motor
+* Battery
+* Control unit
+* IR sensor
+* Solenoid valve
+* Sprocket and chain
+* Flow control valve
+* Geared motor 
+* Shaft
+* clamps and bearings
+
