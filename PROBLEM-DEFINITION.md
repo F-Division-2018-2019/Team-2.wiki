@@ -41,3 +41,24 @@ Sr. no|From survey|Objective |
 |13.| Should the machine has to work through electricity or use some kind of fuel?|Objective|
 |14.| How many pens you want the machine to use?|Constraints|
 
+
+### 1.1 IDENTIFY CLIENTS OBJECTIVES
+
+STEP 1:PREPARE A LIST OF DESIGN OBJECTIVES
+
+|SLNO|OBJECTIVES|
+|----|----------|
+|01|Machine should design the wall|
+|02|Machine should store pen|
+|03|Machine should work through electricity|
+|04|Machine must be poartable|
+### 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
+
+PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR-WISE COMPARISON CHART(PCC)
+
+|OBJECTIVES|DESIGN THE WALL|STORE PEN|WORK THROUGH ELECTRICITY|POARTABLE|SCORE|
+|----------|---------------|---------|------------------------|---------|-----|
+|DESIGN THE WALL|***|1|1|1|3|
+|STORE PEN|0|***|1|1|2|
+|WORK THROUGH ELECTRICITY|0|0|***|1|1|
+|POARTABLE|0|0|0|***|0|
