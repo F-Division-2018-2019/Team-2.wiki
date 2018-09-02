@@ -1,1 +1,1 @@
-Welcome to the Team-2 wiki!
+**Welcome to the Team-2 wiki!**
