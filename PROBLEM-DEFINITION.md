@@ -13,7 +13,8 @@ There's a need of designing interior wall. A machine is required which designs i
 
 ## Enquiry with the client
 
-##Survey
+## Survey
+
 Sr. no|From survey|Objective |
 ------|-----------|----------|
 01|Material of making|wet resistant, light weighted|
