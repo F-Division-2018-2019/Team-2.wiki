@@ -26,7 +26,7 @@
 
 * Control unit : The controller unit is used to control the DC motors and the movement of spray gun fitter on the conveyor belt. Controller unit is provided with 12V signal and as soon as supply is ON. The controller sets to setting mode and the moving and painting distances are given as input to the controller. The controller controls the rotation of DC motor base on the distances given in order to control the wheel and the conveyor belt moves and the spray gun goes to ON condition and if the conveyor belt stops, the spray gun goes to OFF condition.It contains relays for the control of forward and backward movements of DC motors.
 
-*Single Acting 3/2 Solenoid Valve
+* Single Acting 3/2 Solenoid Valve
 A solenoid is an electrical device tat converts electrical energy into straight line motion and force. These are also used to operate a mechanical operation which in turn operates the valve mechanism. Solenoids may be push or pull type. The push type solenoid is one in which the plunger is pushed when  the solenoid is energized electrically.The pull type solenoid is one in which the plunger is pulled when the solenoid is energized. The solenoid control valve is used to control the flow directions is called cut off valve or solenoid valve. This solenoid cut off valve is controlled by the electronic control unit.
 * Gearbox: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
