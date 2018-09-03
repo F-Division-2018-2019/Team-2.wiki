@@ -28,6 +28,7 @@
 
 * Single Acting 3/2 Solenoid Valve
 A solenoid is an electrical device tat converts electrical energy into straight line motion and force. These are also used to operate a mechanical operation which in turn operates the valve mechanism. Solenoids may be push or pull type. The push type solenoid is one in which the plunger is pushed when  the solenoid is energized electrically.The pull type solenoid is one in which the plunger is pulled when the solenoid is energized. The solenoid control valve is used to control the flow directions is called cut off valve or solenoid valve. This solenoid cut off valve is controlled by the electronic control unit.
+https://c1.staticflickr.com/2/1450/25723838601_a215364f89_b.jpg
 * Gearbox: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
 ![](https://c1.staticflickr.com/7/6082/6135487397_45860f7e4f_b.jpg)
