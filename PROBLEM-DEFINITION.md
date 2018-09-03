@@ -27,28 +27,28 @@ Sr. no|From Lit. survey|Objective |
 |----|-----------------------|-----------------------------------|
 | 1. |How much can the machine cost?| objective|
 |2.|Should it be automatic or manual?||
-| 3.|Should the machine has to work through electricity or use some fuel?||
-|4.|Should the machine has to work on charging or continuous electricity?||
+| 3.|Should the machine has to work on electricity or use  fuel?||
+|4.|Should the machine has to be charged or runs directly on electricity?||
 |5.|Should the machine has to paint the wall or design it?||
 |6.|What are the other features expected?||
-|7.|What is the maximum weight of the machine?|constraints|
+|7.|What can be the maximum weight of the machine?|constraints|
 |8.|What shape and materials can the machine be made of?||
 |9.|What can be the size of the machine?||
-|10.|What is the minimum time should the machine work continuously?||
-|11.| How many pens should the machine has to use?||
+|10.|What must be the minimum time of automachine working continuously?||
+|11.| How many pens the automac should have?||
 |12.| Should it display the time taken to complete the process?|Function|
 |13.| Should the machine has to indicate the process of completion?||
 |14.| What all kinds of design should the machine draw?||
 |15.| Should the machine has to store paint or ink in it?||
 
 
-### 1.1 IDENTIFY CLIENTS OBJECTIVES
+### 1.1 CLIENTS  MAJOR CONCERNS 
 
 STEP 1:PREPARE A LIST OF DESIGN OBJECTIVES
 
 |SLNO|OBJECTIVES|
 |----|----------|
-|01|Machine should design the wall|
+|01|User friendly|
 |02|Machine should store pen|
 |03|Machine should work through electricity|
 |04|Machine must be poartable|
