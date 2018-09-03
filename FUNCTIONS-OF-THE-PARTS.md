@@ -17,7 +17,8 @@
            of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
-* IR sensor : IR(infrared) is th typical light source being used in thye sensor for robot to detect opaque object. in this nproject, no programmimg, controller and soldering are required. th basic principle of IR sensor is based on an IR emitter and IR recive. IR emitter will emit infrared continously whn powr is supplie to it. on the hand, the IR reciveer will be connected and prform the task of a voltage divider. IR reciever can be imagine as a transistor with its base currnt determine by the intensity of IR lighrt recieved.
+* IR sensor : IR(infrared) is the typical light source being used in the sensor for robot to detect opaque object. In this 
+ project, no programming, controller and soldering are required. The basic principle of IR sensor is based on an IR emitter and IR receive. IR emitter will emit infrared continuously when power is supplied to it. on the hand, the IR receiver will be connected and perform the task of a voltage divider. IR receiver can be imagine as a transistor with its base current determine by the intensity of IR light received.
 
 ![](https://c1.staticflickr.com/4/3703/10779491705_3bb256129c_b.jpg)
 * Gearbox: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
