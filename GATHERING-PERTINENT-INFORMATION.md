@@ -70,6 +70,13 @@ Following parts are required to construct the machine
 * IR sensor : IR(infrared) is th typical light source being used in thye sensor for robot to detect opaque object. in this nproject, no programmimg, controller and soldering are required. th basic principle of IR sensor is based on an IR emitter and IR recive. IR emitter will emit infrared continously whn powr is supplie to it. on the hand, the IR reciveer will be connected and prform the task of a voltage divider. IR reciever can be imagine as a transistor with its base currnt determine by the intensity of IR lighrt recieved.
 
 ![](https://c1.staticflickr.com/4/3703/10779491705_3bb256129c_b.jpg)
+
+
+* Control unit : The controller unit is used to control the DC motors and the movement of spray gun fitter on the conveyor belt. Controller unit is provided with 12V signal and as soon as supply is ON. The controller sets to setting mode and the moving and painting distances are given as input to the controller. The controller controls the rotation of DC motor base on the distances given in order to control the wheel and the conveyor belt moves and the spray gun goes to ON condition and if the conveyor belt stops, the spray gun goes to OFF condition.It contains relays for the control of forward and backward movements of DC motors.
+
+* Single Acting 3/2 Solenoid Valve
+A solenoid is an electrical device tat converts electrical energy into straight line motion and force. These are also used to operate a mechanical operation which in turn operates the valve mechanism. Solenoids may be push or pull type. The push type solenoid is one in which the plunger is pushed when  the solenoid is energized electrically.The pull type solenoid is one in which the plunger is pulled when the solenoid is energized. The solenoid control valve is used to control the flow directions is called cut off valve or solenoid valve. This solenoid cut off valve is controlled by the electronic control unit.
+
 * Gearbox: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
 ![](https://c1.staticflickr.com/7/6082/6135487397_45860f7e4f_b.jpg)
