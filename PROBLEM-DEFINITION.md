@@ -33,7 +33,7 @@ Sr. no|From Lit. survey|Objective |
 |6.|What are the other features expected?||
 |7.|What is the maximum weight of the machine?|constraints|
 |8.|What shape and materials can the machine be made of?||
-|9.|What can be the size of the machine?|Objective|
+|9.|What can be the size of the machine?||
 |10.|What is the minimum time should the machine work continuously?||
 |11.| How many pens should the machine has to use?||
 |12.| Should it display the time taken to complete the process?|Function|
