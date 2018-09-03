@@ -54,12 +54,8 @@ Sr. no|From Lit. survey|Objective |
 
 PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR-WISE COMPARISON CHART(PCC)
 
-|OBJECTIVES|DESIGN THE WALL|STORE PEN|WORK THROUGH ELECTRICITY|PORTABLE|SCORE|
-|----------|---------------|---------|------------------------|---------|-----|
-|DESIGN THE WALL|***|1|1|1|3|
-|STORE PEN|0|***|1|1|2|
-|WORK THROUGH ELECTRICITY|0|0|***|1|1|
-|PORTABLE|0|0|0|***|0|
+|Objectives|User Friendly|Light and Portable|Precise |Run On Electricity|Score|
+|----------|-------------|------------------|--------|---------------------|-----|
 
 RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS 
 
