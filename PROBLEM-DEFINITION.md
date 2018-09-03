@@ -44,14 +44,12 @@ Sr. no|From Lit. survey|Objective |
 
 ### 1.1 CLIENTS  MAJOR CONCERNS 
 
-STEP 1:PREPARE A LIST OF DESIGN OBJECTIVES
-
 |SLNO|OBJECTIVES|
 |----|----------|
 |01|User friendly|
-|02|Machine should store pen|
-|03|Machine should work through electricity|
-|04|Machine must be poartable|
+|02|Light & Portable|
+|03|Precise|
+|04|Run on Electricity|
 ### 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 
 PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR-WISE COMPARISON CHART(PCC)
