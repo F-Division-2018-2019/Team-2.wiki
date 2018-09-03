@@ -25,20 +25,21 @@ Sr. no|From Lit. survey|Objective |
 
 |SLNO|QUETIONS TO THE CLIENTS|CONSTRAINTS/OBJECTIVE/FUNCTIONS| 
 |----|-----------------------|-----------------------------------|
-| 1. |How much can the machine cost?| Constraints|
-|2. |What must be the size of machine?|Constraints|
-| 3. |What must be the weight of the machine?|Objective|
-|4.|Should it function automatic or manual?|Function|
-|5.|Do you want the machine to indicate the process of completion?|Function|
-|6.|What must be the minimum time you want the machine to work?|Constraints|
-|7.|Do you want the machine to design the wall or paint it?|Objective|
-|8.|What shape and materials can the machine be made of?|Constraints|
-|9.|What are the other features expected?|Objective|
-|10.|What all kinds of designs should the machine do?|Function|
-|11.| Should the machine has to store the paints?|objective|
-|12.| should it display the time taken to complete the process?|Function|
-|13.| Should the machine has to work through electricity or use some kind of fuel?|Objective|
-|14.| How many pens you want the machine to use?|Constraints|
+| 1. |How much can the machine cost?| objective|
+|2.|Should it be automatic or manual?||
+| 3.|Should the machine has to work through electricity or use some fuel?||
+|4.|Should the machine has to work on charging or continuous electricity?||
+|5.|Should the machine has to paint the wall or design it?||
+|6.|What are the other features expected?||
+|7.|What is the maximum weight of the machine?|constraints|
+|8.|What shape and materials can the machine be made of?||
+|9.|What can be the size of the machine?|Objective|
+|10.|What is the minimum time should the machine work continuously?||
+|11.| How many pens should the machine has to use?||
+|12.| Should it display the time taken to complete the process?|Function|
+|13.| Should the machine has to indicate the process of completion?||
+|14.| What all kinds of design should the machine draw?||
+|15.| Should the machine has to store paint or ink in it?||
 
 
 ### 1.1 IDENTIFY CLIENTS OBJECTIVES
@@ -55,12 +56,12 @@ STEP 1:PREPARE A LIST OF DESIGN OBJECTIVES
 
 PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR-WISE COMPARISON CHART(PCC)
 
-|OBJECTIVES|DESIGN THE WALL|STORE PEN|WORK THROUGH ELECTRICITY|POARTABLE|SCORE|
+|OBJECTIVES|DESIGN THE WALL|STORE PEN|WORK THROUGH ELECTRICITY|PORTABLE|SCORE|
 |----------|---------------|---------|------------------------|---------|-----|
 |DESIGN THE WALL|***|1|1|1|3|
 |STORE PEN|0|***|1|1|2|
 |WORK THROUGH ELECTRICITY|0|0|***|1|1|
-|POARTABLE|0|0|0|***|0|
+|PORTABLE|0|0|0|***|0|
 
 RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS 
 
