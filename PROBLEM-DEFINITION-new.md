@@ -25,21 +25,20 @@ Sr. no|From Lit. survey|Objective |
 
 |SLNO|QUETIONS TO THE CLIENTS|CONSTRAINTS/OBJECTIVE/FUNCTIONS| 
 |----|-----------------------|-----------------------------------|
-| 1. |How much can the machine cost?| objective|
-|2.|Should it be automatic or manual?||
-| 3.|Should the machine has to work on electricity or use  fuel?||
-|4.|Should the machine has to be charged or runs directly on electricity?||
-|5.|Should the machine has to paint the wall or design it?||
-|6.|What are the other features expected?||
-|7.|What can be the maximum weight of the machine?|constraints|
-|8.|What shape and materials can the machine be made of?||
-|9.|What can be the size of the machine?||
-|10.|What must be the minimum time of automachine working continuously?||
-|11.| How many pens the automac should have?||
-|12.| Should it display the time taken to complete the process?|Function|
-|13.| Should the machine has to indicate the process of completion?||
-|14.| What all kinds of design should the machine draw?||
-|15.| Should the machine has to store paint or ink in it?||
+| 1. |How much can the machine cost?| CONSTRAINT|
+|2.|Should it function automatic or manual?|FUNCTION|
+| 3.|Should the machine has to work on electricity or use  fuel?|OBJECTIVE|
+|5.|Should the machine has to paint the wall or design it?|FUNCTION|
+|6.|What are the other features expected?|OBJECTIVE|
+|7.|What can be the maximum weight of the machine?|OBJECTIVE|
+|8.|What shape and materials can the machine be made of?|OBJECTIVE|
+|9.|What can be the size of the machine?|OBJECTIVE|
+|10.|What must be the minimum time of automachine working continuously?|CONSTRAINT|
+|11.| How many pens the machine should have?|CONSTRAINT|
+|12.| Should it display the time taken to complete the process?|FUNCTION|
+|13.| Should the machine has to indicate the process of completion?|FUNCTION|
+|14.| What all kinds of design should the machine draw?|FUNCTION|
+|15.| Should the machine has to store paint or ink in it?|OBJECTIVE|
 
 
 ### 1.1 CLIENTS  MAJOR CONCERNS 
