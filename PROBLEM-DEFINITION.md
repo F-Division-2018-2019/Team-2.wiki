@@ -48,24 +48,28 @@ Sr. no|From Lit. survey|Objective |
 |----|----------|
 |01|User friendly|
 |02|Light & Portable|
-|03|Precise|
+|03|Precision|
 |04|Run on Electricity|
 ### 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 
 PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR-WISE COMPARISON CHART(PCC)
 
-|Objectives|User Friendly|Light and Portable|Precise |Run On Electricity|Score|
-|----------|-------------|------------------|--------|---------------------|-----|
+|Objectives|User Friendly|Light and Portable|Precision|Run On Electricity|Score|
+|----------|-------------|------------------|---------|--------------------|-----|
+|User Friendly|***|01|00|01|
+|Light and Portable|00|***|00|01|
+|Precision|01|01|***|01|
+|Run on electricity|00|00|00|***|
 
 RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS 
 
-1.User friendly
+1.Precision
 
-2.Light & Portable
+2.User Friendly
 
-3.Precision
+3.Light and Portable
 
-4.Efficiency
+4.Run on Electricity
 
 BASED ON THE INFORMATION GATHERED THROUGH INTRTACTION WITH THE CLIENT,INITIAL SURVEY AND COMPLETING PHASE 1.1 THE PROBLEM DEFINITION IS FORMULATED AS FOLLOWS
 
