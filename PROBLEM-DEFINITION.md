@@ -2,7 +2,7 @@
 ## Introduction
 * **Need statement**- Interior Wall Designing Robot
 
-* **Designers**- Abhishek Baloji(619),Gururaj Anandashetti(610),Kavya Kamble(614),Rohini()
+* **Designers**- Abhishek Baloji(619),Gururaj Anandashetti(610),Kavya Kamble(614),Rohini Jangalagi(640)
 
 * **client**- Sanjeev Kavale
 
@@ -12,12 +12,12 @@
 There's a need of designing the interior wall. A machine is required which designs interior wall automatically.
 
 
-## Survey
+## Literature Survey
 
-Sr. no|From survey|Objective |
-------|-----------|----------|
+Sr. no|From Lit. survey|Objective |
+------|--------------------|----------|
 01|Material of making|wet resistant, light weighted|
-02|Designs|circular, spiral, zig-zag etc. |
+02|design |circular, spiral, zig-zagc.etc |
 03|Colouring pens|multicolours,should give constant colours, ink should not spread|
 
 ### QUETIONS ASKED TO THE CLIENT
