@@ -7,7 +7,7 @@ Following parts are required to construct the machine
 * Battery
 * Control unit
 * IR sensor
-* Solenoid valve
+*3/2 Solenoid valve
 * Sprocket and chain
 * Flow control valve
 * Geared motor 
