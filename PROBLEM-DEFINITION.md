@@ -49,7 +49,7 @@ Sr. no|From Lit. survey|Objective |
 |01|User friendly|
 |02|as small as possible|
 |03|look good|
-|04|efficient|
+|04|Writing efficiency|
 ### 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 Priority among various objectives is set through a technique called Pairwise Comparison Chart (PCC) 
 
@@ -57,10 +57,10 @@ Priority among various objectives is set through a technique called Pairwise Com
 |----------|---------------|---------|------------------------|---------|-----|
 |user friendly|***|1|0|1|2|
 |as small as possible|0|***|0|1|1|
-|efficient|1|1|***|1|3|
-|look good|0|0|0|***|0|
+|Writing efficiency|1|1|***|1|3|
+||0|0|0|***|0|
 
-Rank wise objectivesin order of decreasing value of importance and the list is 
+Rank wise objectives in order of decreasing value of importance and the list is 
 
 1.efficient
 
