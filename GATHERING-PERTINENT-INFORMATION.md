@@ -18,13 +18,9 @@ The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end eff
 ![](https://manufacturingstories.com/wp-content/uploads/2018/02/sequence.00_01_58_15.Still008.jpg)
 
 This robot was deigned in calfornia .This robot was ment to work right along side humans,delicately sanding and painting
-Things like speaker cases or cabinets for medical devices which sounded a lot like a first step towards replacing the companies workers all together every one did indeed keep their jobs today,three of the machines from universal robots handle the brute sanding and painting, while humans handle most complicated tasks like assembely some of the workers even turned into robot technicians.This is called collabarative  robotics .
+Things like speaker cases or cabinets for medical devices which sounded a lot like a first step towards replacing the companies workers all together every one did indeed keep their jobs today,three of the machines from universal robots handle the brute sanding and painting, while humans handle most complicated tasks like assembely some of the workers even turned into robot technicians.This is called collabarative  robotics .[2]
 
 
-
-LINKS-1.manufacturingstories.com
-
-      2.https://www.wired.com/story/the-tale-of-the-painting-robot-that-didnt-steal-anyones-job/
 
 # 3 SPRAY PAINTING MACHINE
 ![](https://www.researchgate.net/publication/258396513/figure/fig3/AS:320559842906128@1453438830268/a-The-part-of-generated-gun-path-of-the-workpiece-b-Robotic-spray-painting.png)
@@ -122,4 +118,6 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 
 REFERENCES
 
-[1]AUTOMATIC SENSOR BASED WALL PAINTING ROBOT ,AUTHORS-Vani Mukundan1, Mohamed Sirajudeen K I2, Nidhinsha3, Sheron B Joseph4 ,PUBLISHED- International Journal of Advances in Engineering & Scientific Research, Vol.4, Issue 1, Jan-2017,   
+[1]AUTOMATIC SENSOR BASED WALL PAINTING ROBOT ,AUTHORS-Vani Mukundan1, Mohamed Sirajudeen K I2, Nidhinsha3, Sheron B Joseph4 ,PUBLISHED- International Journal of Advances in Engineering & Scientific Research, Vol.4, Issue 1, Jan-2017, 
+
+[2]THE TALE OF THE PAINTING ROBOT THAT DIDN’T STEAL ANYONE’S JOB  
