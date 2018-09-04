@@ -102,7 +102,15 @@ A solenoid is an electrical device tat converts electrical energy into straight 
  X-Y Plotter drawing robot : X Y Plotter is a robot that operates in two axes of motion ( x and y) in order to draw 
                continous vector grapics.
 
-![](https://ksr-ugc.imgix.net/assets/021/263/441/36de0d70013ddf640977f7de4d1b155d_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1528217671&auto=format&q=92&s=c2bda342a3a6a31c97b44c977b2465ce)[5]
+![](https://ksr-ugc.imgix.net/assets/021/263/441/36de0d70013ddf640977f7de4d1b155d_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1528217671&auto=format&q=92&s=c2bda342a3a6a31c97b44c977b2465ce)
+
+Maverick : MIST(Mobile intelligent spraying technology) recently unveiled a robot named Maverick that can seemingly slap the paint up on the walls in a professional fashion.Maverick is a fully functional autonomous wall painting robot fully equipped with all latest sensors and autonomous technologies. The robot uses mapping technology and a sort of elevator like neck to spray up and down walls.
+
+![](https://cdn-images-1.medium.com/max/1600/1*zEBwcxEATjFUrHEj8WBCdA.png)
+
+
+
+[5]
 
 # DIY
 
