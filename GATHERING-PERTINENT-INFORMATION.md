@@ -127,6 +127,18 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 
 * www.sciencedaily.com
 
+# COST ESTIMATION
+|SLNO|NAME OF THE PART|COST|
+|1|RC SYSTEM|800|
+|2|WHEELS|150|
+|3|BEARINGS|780|
+|4|SHRAFT|50|
+|5|PENS|100|
+|6|DC MOTOR|250|
+|7|CLAMPS|350|
+|8|TRANSFORMER|350|
+|9|BATTERY|500|
+|10|OTHER EXPENSES|500|
 REFERENCES
 
 [1]AUTOMATIC SENSOR BASED WALL PAINTING ROBOT ,AUTHORS-Vani Mukundan1, Mohamed Sirajudeen K I2, Nidhinsha3, Sheron B Joseph4 ,PUBLISHED- International Journal of Advances in Engineering & Scientific Research, Vol.4, Issue 1, Jan-2017, 
