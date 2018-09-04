@@ -99,9 +99,6 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 
 # DIY
 
-* www.youtube.com
-
-* www.google.co.in
 
 * www.flickr.com
 
@@ -122,3 +119,5 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 * www.robotshop.com
 
 * www.sciencedaily.com
+
+REFERENCES
