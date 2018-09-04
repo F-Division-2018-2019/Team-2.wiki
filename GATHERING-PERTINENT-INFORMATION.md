@@ -17,7 +17,10 @@ The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end eff
 # 2.SANDING AND PAINTING MACHINE
 ![](https://manufacturingstories.com/wp-content/uploads/2018/02/sequence.00_01_58_15.Still008.jpg)
 
-THIS ROBOT WAS DESIGNED IN CALFORNIA.THIS ROBOT WAS MENT TO WORK RIGHT ALONGSIDE  HUMANS,DELICATELY SANDING AND PAINTING THINGS LIKE SPEAKER CASES OR CABINETS FOR MEDICAL DEVICES.WHICH SOUNDED A LOT LIKE A FIRST STEP TOWARD REPLACING THE  COMPANYS WORKERS ALTOGETHER.EVERY ONE DID INDEED KEEP THEIR JOBS.TODAY,3 OF THE MACHINES FROM UNIVERSAL ROBOTS HANDLE THE BRUTE SANDING AND PAINTING,WHILE HUMANS HANDLE MOST COMPLICATED TASKS LIKE ASSEMBELY.SOME OF THE WORKERS EVEN TURNED INTO ROBOT TECHNICIANS.THIS IS CALLEDCOLLABARATIVE ROBOTICS
+This robot was deigned in calfornia .This robot was ment to work right along side humans,delicately sanding and painting
+Things like speaker cases or cabinets for medical devices which sounded a lot like a first step towards replacing the companies workers all together every one did indeed keep their jobs today,three of the machines from universal robots handle the brute sanding and painting, while humans handle most complicated tasks like assembely some of the workers even turned into robot technicians.This is called collabarative  robotics .
+
+
 
 LINKS-1.manufacturingstories.com
 
