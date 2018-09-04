@@ -29,8 +29,7 @@ LINKS-1.manufacturingstories.com
 # 3 SPRAY PAINTING MACHINE
 ![](https://www.researchgate.net/publication/258396513/figure/fig3/AS:320559842906128@1453438830268/a-The-part-of-generated-gun-path-of-the-workpiece-b-Robotic-spray-painting.png)
 
-SPRAY PAINTING MACHINE WORKS ON ELECTRICITY.IT IS USED TO PAINT CARS,SMALL PORTION OF WALLS.THE MAIN BODY PART IS FIXED ON SLIDER WHICH ALLOWS MOVEMENT FOR THE MACHINE. MANY DIFFERENT COLOURS OF SPRAYS CAN BE USED.AT A TIME A MACHINE CAN SPRAY MORE THAN ONE COLOUR,IT HAS REDUCED THE WORKS OF LABOURS IN MANY FACTORIES.
-
+Spray painting machine works on electricity it is used to paint cars,small portion of walls the main body part is fixed on slider which allows movement for the machine.Many different colours of the sprays can be used.At a time a machine can spray more than one colour it has reduced the works of labours in many factories. 
 
 # PARTS OF THE MACHINE
 
