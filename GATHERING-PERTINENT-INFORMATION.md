@@ -140,7 +140,8 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 |8|TRANSFORMER|350|
 |9|BATTERY|500|
 |10|OTHER EXPENSES|500|
-REFERENCES
+
+# REFERENCES
 
 [1]AUTOMATIC SENSOR BASED WALL PAINTING ROBOT ,AUTHORS-Vani Mukundan1, Mohamed Sirajudeen K I2, Nidhinsha3, Sheron B Joseph4 ,PUBLISHED- International Journal of Advances in Engineering & Scientific Research, Vol.4, Issue 1, Jan-2017, 
 
