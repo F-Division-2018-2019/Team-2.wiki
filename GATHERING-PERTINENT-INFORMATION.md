@@ -129,6 +129,7 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 
 # COST ESTIMATION
 |SLNO|NAME OF THE PART|COST|
+|----|----------------|----|
 |1|RC SYSTEM|800|
 |2|WHEELS|150|
 |3|BEARINGS|780|
