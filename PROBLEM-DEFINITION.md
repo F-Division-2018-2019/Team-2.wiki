@@ -17,8 +17,7 @@ There's a need of designing the interior wall. A machine is required which desig
 Sr. no|From Lit. survey|Objective |
 ------|--------------------|----------|
 01|Material of making|wet resistant, light weighted|
-02|design |circular, spiral, zig-zagc.etc |
-03|Colouring pens|multicolours,should give constant colours, ink should not spread|
+
 
 ### QUETIONS ASKED TO THE CLIENT
 
