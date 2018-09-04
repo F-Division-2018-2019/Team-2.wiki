@@ -93,6 +93,17 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 ![](https://www.publicdomainpictures.net/pictures/200000/velka/nine-volt-battery.jpg)
 
 
+# Direct Solutions
+
+ Scribit : Created my MIT Professor Carlo Ratti. Scribit is a small "writing robot" that can draw images and text on any 
+            vertical surface.It is a new wall hanging robot that is capable of drawing almost anything you can think of in a 
+            selection of colours using right and erase pens.
+
+ X-Y Plotter drawing robot : X Y Plotter is a robot that operates in two axes of motion ( x and y) in order to draw 
+               continous vector grapics.
+
+![](https://ksr-ugc.imgix.net/assets/021/263/441/36de0d70013ddf640977f7de4d1b155d_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1528217671&auto=format&q=92&s=c2bda342a3a6a31c97b44c977b2465ce)
+
 # DIY
 
 
