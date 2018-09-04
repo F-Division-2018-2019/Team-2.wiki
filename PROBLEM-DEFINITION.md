@@ -51,8 +51,7 @@ Sr. no|From Lit. survey|Objective |
 |03|look good|
 |04|efficient|
 ### 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
-
-PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR-WISE COMPARISON CHART(PCC)
+Priority among various objectives is set through a technique called Pairwise Comparison Chart (PCC) 
 
 |OBJECTIVES|user friendly|as small as possible| efficient|look good|SCORE|
 |----------|---------------|---------|------------------------|---------|-----|
@@ -61,7 +60,7 @@ PRIORITY AMONG VARIOUS OBJECTIVES IS SET THROUGH A TECHNIQUE CALLED PAIR-WISE CO
 |efficient|1|1|***|1|3|
 |look good|0|0|0|***|0|
 
-RANK THE OBJECTIVES IN ORDER OF DECREASING VALUE OF IMPORTANCE AND THE LIST IS 
+Rank wise objectivesin order of decreasing value of importance and the list is 
 
 1.efficient
 
