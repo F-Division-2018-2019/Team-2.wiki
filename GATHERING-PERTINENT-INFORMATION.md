@@ -159,4 +159,4 @@ Maverick : MIST(Mobile intelligent spraying technology) recently unveiled a robo
 
 [4]AUTOMATIC WALL PAINTING ROBOT,AUTHORS-P.KEERTHANAA,K.JEEVITHA,V.NAVINA,G.INDIRA,S.JAYAMANI,PUBLISHED-international journal of innovative science
  
-[5]
+[5]Autonomous Painting via MIST’s Maverick Robot,MIST (Mobile Intelligent Spraying Technologies),Scribit - Turn your wall into an interactive canvas
