@@ -10,4 +10,5 @@
 
  Maverick : MIST(Mobile intelligent spraying technology) recently unveiled a robot named Maverick that can seemingly slap 
            the paint up on the walls in a professional fashion.Maverick is a fully functional autonomous wall painting robot 
-           fully equipped with all latest sensors and autonomous technologies.
+           fully equipped with all latest sensors and autonomous technologies. The robot uses mapping technology and a sort 
+           of elevator like neck to spray up and down walls. 
