@@ -53,7 +53,7 @@ Sr. no|From Lit. survey|Objective |
 ### 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 Priority among various objectives is set through a technique called Pairwise Comparison Chart (PCC) 
 
-|OBJECTIVES|user friendly|as small as possible| efficient|look good|SCORE|
+|OBJECTIVES|user friendly|as small as possible|Writing efficiency ||SCORE|
 |----------|---------------|---------|------------------------|---------|-----|
 |user friendly|***|1|0|1|2|
 |as small as possible|0|***|0|1|1|
@@ -62,7 +62,7 @@ Priority among various objectives is set through a technique called Pairwise Com
 
 Rank wise objectives in order of decreasing value of importance and the list is 
 
-1.efficient
+1.Writing efficiency
 
 2.user friendly
 
@@ -72,7 +72,7 @@ Rank wise objectives in order of decreasing value of importance and the list is
 
 Based on the information gathered through intraction with the client, initially survey and completing phase 1.1 The problem definition is formulated as follows 
 
-|*   Problem Definition Version  1.1- CONSTRUCT A EFFICIENT MACHINE WHICH  MUST BE USER FRIENDLY ,AS SMALL AS POSSIBLE AND MUST LOOK GOOD  |
+|*   Problem Definition Version  1.1- Design a  machine which should write efficiently,be user friendly,must be as small as possible and  |
 |-|
 
 
@@ -85,7 +85,7 @@ Based on the information gathered through intraction with the client, initially 
 3.The machine should use only one pen.
 
 |* Problem Definition Version 
- 1.2-  CONSTRUCT A EFFICIENT MACHINE WHICH  MUST BE USER FRIENDLY ,AS SMALL AS POSSIBLE AND MUST LOOK GOOD.THE MACHINE MUST BE CONSTRUCTED WITHIN 4000/-RS,IT SHOULD WORK FOR A MINIMUM TIME OF 3HRS AND THE MACHINE SHOULD USE ONLY ONE PEN.|
+ 1.2-  Design a  machine which should write efficiently,be user friendly,must be as small as possible and .The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen|
 |-|
 
 ### 1.4 ESTABLISH THE FUNCTIONS
@@ -94,7 +94,7 @@ Based on the information gathered through intraction with the client, initially 
 
 2.The machine should indicate the process of completion.
 
-3.The machine should do many kinds of design.
+3.The machine should do any kinds of design.
 
 4.The machine should identify the wall.
 
@@ -103,5 +103,4 @@ Based on the information gathered through intraction with the client, initially 
 
 
 
-|* Problem Definition Version 1.3- CONSTRUCT A EFFICIENT MACHINE WHICH  MUST BE USER FRIENDLY ,AS SMALL AS POSSIBLE AND MUST LOOK GOOD.THE MACHINE MUST BE CONSTRUCTED WITHIN 4000/-RS,IT SHOULD WORK FOR A MINIMUM TIME OF 3HRS AND THE MACHINE SHOULD USE ONLY ONE PEN..THE MACHINE SHOULD FUNCTION AUTOMATICALLY,IT SHOULD INDICATE THE PROCESS OF COMPLETION AND IT SHOULD DO MANY KINDS OF DESIGN,THE MACHINE SHOULD BE ABLE TO IDENTIFY THE WALL,AND THE MACHINE SHOULD BE MOVEABLE
-|-| 
+|* Problem Definition Version 1.3-  Design a  machine which should write efficiently,be user friendly,must be as small as possible and .The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen.The machine should function automatically, it should indicate the process of completion,should do any kind of design,should identify the wall and should be movable|-| 
