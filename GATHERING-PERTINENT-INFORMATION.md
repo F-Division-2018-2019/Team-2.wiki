@@ -187,7 +187,7 @@ fig[17]
 
 [6] https://manufacturingstories.com/wp-content/uploads/2018/02/sequence.00_01_58_15.Still008.jpg
 
-[7] https://www.researchgate.net/publication/258396513/figure/fig3/AS:320559842906128@1453438830268/a-The-part-of-generated-gun-path-of-the-workpiece-b-Robotic-spray-painting.png)
+[7]https://www.researchgate.net/publication/258396513/figure/fig3/AS:320559842906128@1453438830268/a-The-part-of-generated-gun-path-of-the-workpiece-b-Robotic-spray-painting.png)
 
 [8] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvzVmrQI6Ax4vztjWnl0_Hy0AdOb4s56EXJmRNDNbnGGH_e28B)
 
