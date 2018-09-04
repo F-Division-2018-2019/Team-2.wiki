@@ -70,9 +70,9 @@ Rank wise objectivesin order of decreasing value of importance and the list is
 
 4.look good
 
-BASED ON THE INFORMATION GATHERED THROUGH INTRTACTION WITH THE CLIENT,INITIAL SURVEY AND COMPLETING PHASE 1.1 THE PROBLEM DEFINITION IS FORMULATED AS FOLLOWS
+Based on the information gathered through intraction with the client, initially survey and completing phase 1.1 The problem definition is formulated as follows 
 
-|*   PROBLEM DEFINITION VERSION 1.1- CONSTRUCT A EFFICIENT MACHINE WHICH  MUST BE USER FRIENDLY ,AS SMALL AS POSSIBLE AND MUST LOOK GOOD  |
+|*   Problem Definition Version  1.1- CONSTRUCT A EFFICIENT MACHINE WHICH  MUST BE USER FRIENDLY ,AS SMALL AS POSSIBLE AND MUST LOOK GOOD  |
 |-|
 
 
