@@ -91,3 +91,30 @@ A solenoid is an electrical device tat converts electrical energy into straight 
            little friction as possible. Ball bearings are used.
 
 ![](https://www.publicdomainpictures.net/pictures/250000/velka/ball-bearing.jpg)
+
+
+# DIY
+
+* www.youtube.com
+
+* www.google.co.in
+
+* www.flickr.com
+
+* www.alamy.com
+
+* importantevents24.com
+
+* www.wired.com
+
+* manufacturingstories.com
+
+* www.sciencedirect.com
+
+* www.researchgate.net
+
+* waset.org
+
+* www.robotshop.com
+
+* www.sciencedaily.com
