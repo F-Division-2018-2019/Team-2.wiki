@@ -1,3 +1,0 @@
-* Battery : In order to provide supply to the controller unit battery is used. Lead acid battery is used in this project. The lead acid battery is a rechargeable battery. Despite having a very low energy to weight ratio and a low energy to volume ratio their ability to supply high surge currents means that the cells maintain a relatively large power to weight ratio. These features along with their low cost make them attractive for use in motor vehicles to provide the high current required by automobiles starter motors.
-
-![](https://www.publicdomainpictures.net/pictures/200000/velka/nine-volt-battery.jpg)
