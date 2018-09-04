@@ -11,9 +11,7 @@ The development of service robots became popular recently due to fact that the s
 * tiling
 * masonary
 
-The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end effector pay load of 30kg.It is mounted on 3 wheeled mobile robot which gives another 3 DOF.The platform moves between work stations and at each one it displays four stabilizing legs.The robot arm used is the s-700 model made by General Motors,of 500kg weight.
-
-LINK-file:///C:/Users/GURURAJ/Downloads/Paper-6%20%20Issue-1%20%20Engg%20full%20paper%20page%2049-56%20%20Vani%20Mukundan%20Sirajudeen%20Jan-2017.pdf
+[1]The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end effector pay load of 30kg.It is mounted on 3 wheeled mobile robot which gives another 3 DOF.The platform moves between work stations and at each one it displays four stabilizing legs.The robot arm used is the s-700 model made by General Motors,of 500kg weight
 
 
 # 2.SANDING AND PAINTING MACHINE
@@ -121,3 +119,4 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 * www.sciencedaily.com
 
 REFERENCES
+[1]-6%20%20Issue-1%20%20Engg%20full%20paper%20page%2049-56%20%20Vani%20Mukundan%20Sirajudeen%20Jan-2017.pdf
