@@ -11,7 +11,7 @@ The development of service robots became popular recently due to fact that the s
 * tiling
 * masonary
 
-[1]The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end effector pay load of 30kg.It is mounted on 3 wheeled mobile robot which gives another 3 DOF.The platform moves between work stations and at each one it displays four stabilizing legs.The robot arm used is the s-700 model made by General Motors,of 500kg weight
+The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end effector pay load of 30kg.It is mounted on 3 wheeled mobile robot which gives another 3 DOF.The platform moves between work stations and at each one it displays four stabilizing legs.The robot arm used is the s-700 model made by General Motors,of 500kg weight.[1]
 
 
 # 2.SANDING AND PAINTING MACHINE
@@ -119,4 +119,4 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 * www.sciencedaily.com
 
 REFERENCES
-[1]-6%20%20Issue-1%20%20Engg%20full%20paper%20page%2049-56%20%20Vani%20Mukundan%20Sirajudeen%20Jan-2017.pdf
+[1]AUTOMATIC SENSOR BASED WALL PAINTING ROBOT ,AUTHORS-Vani Mukundan1, Mohamed Sirajudeen K I2, Nidhinsha3, Sheron B Joseph4 ,PUBLISHED- International Journal of Advances in Engineering & Scientific Research, Vol.4, Issue 1, Jan-2017,   
