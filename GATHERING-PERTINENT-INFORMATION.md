@@ -17,7 +17,7 @@ The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end eff
 # 2.SANDING AND PAINTING MACHINE
 ![](https://manufacturingstories.com/wp-content/uploads/2018/02/sequence.00_01_58_15.Still008.jpg)
 
-fig[6]
+fig-1.1Sanding and Painting Robot[6]
 
 This robot was deigned in California .This robot was meant to work right along side humans,delicately sanding and painting
 Things like speaker cases or cabinets for medical devices which sounded a lot like a first step towards replacing the companies workers all together every one did indeed keep their jobs today,three of the machines from universal robots handle the brute sanding and painting, while humans handle most complicated tasks like assembly some of the workers even turned into robot technicians.This is called collaborative  robotics .[2]
@@ -27,7 +27,7 @@ Things like speaker cases or cabinets for medical devices which sounded a lot li
 # 3 SPRAY PAINTING MACHINE
 ![](https://www.researchgate.net/publication/258396513/figure/fig3/AS:320559842906128@1453438830268/a-The-part-of-generated-gun-path-of-the-workpiece-b-Robotic-spray-painting.png)
 
-fig[7]
+fig-1.2 Spray painting robot[7]
 
 Spray painting machine works on electricity it is used to paint cars,small portion of walls the main body part is fixed on slider which allows movement for the machine.Many different colours of the sprays can be used.At a time a machine can spray more than one colour it has reduced the works of labours in many factories. 
 
@@ -60,7 +60,7 @@ Following parts are required to construct the machine
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvzVmrQI6Ax4vztjWnl0_Hy0AdOb4s56EXJmRNDNbnGGH_e28B)
 
-fig[8]
+fig-1.3 Wheels[8]
 
 * Motor  : It is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. 
            These devices transform electrical energy into mechanical energy. The basic principle of dc motor is same as 
@@ -71,46 +71,46 @@ fig[8]
 
 ![](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
 
-fig[9]
+fig-1.4 Motor[9]
 
 * IR sensor : IR(infrared) is th typical light source being used in thye sensor for robot to detect opaque object. in this nproject, no programmimg, controller and soldering are required. th basic principle of IR sensor is based on an IR emitter and IR recive. IR emitter will emit infrared continously whn powr is supplie to it. on the hand, the IR reciveer will be connected and prform the task of a voltage divider. IR reciever can be imagine as a transistor with its base currnt determine by the intensity of IR lighrt recieved.
 
 ![](https://c1.staticflickr.com/4/3703/10779491705_3bb256129c_b.jpg)
 
-fig[10]
+fig-1.5 IR sensor[10]
 
 * Control unit : The controller unit is used to control the DC motors and the movement of spray gun fitter on the conveyor belt. Controller unit is provided with 12V signal and as soon as supply is ON. The controller sets to setting mode and the moving and painting distances are given as input to the controller. The controller controls the rotation of DC motor base on the distances given in order to control the wheel and the conveyor belt moves and the spray gun goes to ON condition and if the conveyor belt stops, the spray gun goes to OFF condition.It contains relays for the control of forward and backward movements of DC motors.
 
 * Single Acting 3/2 Solenoid Valve
 A solenoid is an electrical device tat converts electrical energy into straight line motion and force. These are also used to operate a mechanical operation which in turn operates the valve mechanism. Solenoids may be push or pull type. The push type solenoid is one in which the plunger is pushed when  the solenoid is energized electrically.The pull type solenoid is one in which the plunger is pulled when the solenoid is energized. The solenoid control valve is used to control the flow directions is called cut off valve or solenoid valve. This solenoid cut off valve is controlled by the electronic control unit.
 ![](https://c1.staticflickr.com/2/1450/25723838601_a215364f89_n.jpg)
-fig[11]
+fig-1.6 Solonoid valve[11]
 
 * Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
 ![](https://c1.staticflickr.com/7/6082/6135487397_45860f7e4f_b.jpg)
 
-fig[12]
+fig-1.7 Gears[12]
 
 
 * Shaft : It is rotating machine element which is used to transmit power from gear box to wheel.
 
 ![](https://c1.staticflickr.com/7/6096/6263786067_b314697bb0_b.jpg)
 
-fig[13]
+fig-1.8 Shaft[13]
 
 * Bearing : It is a part of machine that allows one part rotate over another or move in contact with another part ith as 
            little friction as possible. Ball bearings are used.
 
 ![](https://www.publicdomainpictures.net/pictures/250000/velka/ball-bearing.jpg)
 
-fig[14]
+fig- 1.9 Bearing[14]
 
 * Battery : In order to provide supply to the controller unit battery is used. Lead acid battery is used in this project. The lead acid battery is a rechargeable battery. Despite having a very low energy to weight ratio and a low energy to volume ratio their ability to supply high surge currents means that the cells maintain a relatively large power to weight ratio. These features along with their low cost make them attractive for use in motor vehicles to provide the high current required by automobiles starter motors.[5]
 
 ![](https://www.publicdomainpictures.net/pictures/200000/velka/nine-volt-battery.jpg)
 
-fig[15]
+fig-1.10- Battery[15]
 
 # Pulley:
 
@@ -118,7 +118,7 @@ fig[15]
 
 ![](https://images-na.ssl-images-amazon.com/images/I/415E3pOx6kL.jpg)
 
-fig[18]
+fig-1.11 Pulley[18]
 
 
 # Direct Solutions
@@ -132,13 +132,13 @@ fig[18]
 
 ![](https://ksr-ugc.imgix.net/assets/021/263/441/36de0d70013ddf640977f7de4d1b155d_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1528217671&auto=format&q=92&s=c2bda342a3a6a31c97b44c977b2465ce)
 
-fig[16]
+fig-1.12- Scribit[16]
 
 Maverick : MIST(Mobile intelligent spraying technology) recently unveiled a robot named Maverick that can seemingly slap the paint up on the walls in a professional fashion.Maverick is a fully functional autonomous wall painting robot fully equipped with all latest sensors and autonomous technologies. The robot uses mapping technology and a sort of elevator like neck to spray up and down walls.
 
 ![](https://cdn-images-1.medium.com/max/1600/1*zEBwcxEATjFUrHEj8WBCdA.png)
 
-fig[17]
+fig-1.13 maverick robot[17]
 
 
 [5]
