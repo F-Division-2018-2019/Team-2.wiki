@@ -134,3 +134,7 @@ REFERENCES
 [2]THE TALE OF THE PAINTING ROBOT THAT DIDN’T STEAL ANYONE’S JOB ,manufacturingstories.com,A robotic arm that paints and sands things never wanted to steal Eric Magallon’s job—it wanted him to keep it.
 
 [3] AUTOMATIC WALL PAINTING ROBOT,AUTHORS-P.KEERTHANAA,K.JEEVITHA,V.NAVINA,G.INDIRA,S.JAYAMANI,PUBLISHED-international journal of innovative science
+
+[4]AUTOMATIC WALL PAINTING ROBOT,AUTHORS-P.KEERTHANAA,K.JEEVITHA,V.NAVINA,G.INDIRA,S.JAYAMANI,PUBLISHED-international journal of innovative science
+ 
+[5]
