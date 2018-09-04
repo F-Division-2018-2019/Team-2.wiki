@@ -186,3 +186,25 @@ fig[17]
 [5]Autonomous Painting via MIST’s Maverick Robot,MIST (Mobile Intelligent Spraying Technologies),Scribit - Turn your wall into an interactive canvas
 
 [6]https://manufacturingstories.com/wp-content/uploads/2018/02/sequence.00_01_58_15.Still008.jpg
+
+[7]https://www.researchgate.net/publication/258396513/figure/fig3/AS:320559842906128@1453438830268/a-The-part-of-generated-gun-path-of-the-workpiece-b-Robotic-spray-painting.png)
+
+[8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvzVmrQI6Ax4vztjWnl0_Hy0AdOb4s56EXJmRNDNbnGGH_e28B)
+
+[9](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
+
+[10](https://c1.staticflickr.com/4/3703/10779491705_3bb256129c_b.jpg)
+
+[11](https://c1.staticflickr.com/2/1450/25723838601_a215364f89_n.jpg)
+
+[12](https://c1.staticflickr.com/7/6082/6135487397_45860f7e4f_b.jpg)
+
+[13](https://c1.staticflickr.com/7/6096/6263786067_b314697bb0_b.jpg)
+
+[14](https://www.publicdomainpictures.net/pictures/250000/velka/ball-bearing.jpg)
+
+[15](https://www.publicdomainpictures.net/pictures/200000/velka/nine-volt-battery.jpg)
+
+[16](https://ksr-ugc.imgix.net/assets/021/263/441/36de0d70013ddf640977f7de4d1b155d_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1528217671&auto=format&q=92&s=c2bda342a3a6a31c97b44c977b2465ce)
+
+[17](https://cdn-images-1.medium.com/max/1600/1*zEBwcxEATjFUrHEj8WBCdA.png)
