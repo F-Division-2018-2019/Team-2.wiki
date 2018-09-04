@@ -41,7 +41,7 @@ Following parts are required to construct the machine
 * Flow control valve
 * Geared motor 
 * Shaft
-* clamps and bearings
+* clamps and bearings.[3]
 
 
 # FUNCTIONS OF THE PARTS
@@ -90,7 +90,7 @@ A solenoid is an electrical device tat converts electrical energy into straight 
 
 * Battery : In order to provide supply to the controller unit battery is used. Lead acid battery is used in this project. The lead acid battery is a rechargeable battery. Despite having a very low energy to weight ratio and a low energy to volume ratio their ability to supply high surge currents means that the cells maintain a relatively large power to weight ratio. These features along with their low cost make them attractive for use in motor vehicles to provide the high current required by automobiles starter motors.
 
-![](https://www.publicdomainpictures.net/pictures/200000/velka/nine-volt-battery.jpg)
+![](https://www.publicdomainpictures.net/pictures/200000/velka/nine-volt-battery.jpg)[4]
 
 
 # Direct Solutions
@@ -102,7 +102,7 @@ A solenoid is an electrical device tat converts electrical energy into straight 
  X-Y Plotter drawing robot : X Y Plotter is a robot that operates in two axes of motion ( x and y) in order to draw 
                continous vector grapics.
 
-![](https://ksr-ugc.imgix.net/assets/021/263/441/36de0d70013ddf640977f7de4d1b155d_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1528217671&auto=format&q=92&s=c2bda342a3a6a31c97b44c977b2465ce)
+![](https://ksr-ugc.imgix.net/assets/021/263/441/36de0d70013ddf640977f7de4d1b155d_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1528217671&auto=format&q=92&s=c2bda342a3a6a31c97b44c977b2465ce)[5]
 
 # DIY
 
@@ -131,4 +131,6 @@ REFERENCES
 
 [1]AUTOMATIC SENSOR BASED WALL PAINTING ROBOT ,AUTHORS-Vani Mukundan1, Mohamed Sirajudeen K I2, Nidhinsha3, Sheron B Joseph4 ,PUBLISHED- International Journal of Advances in Engineering & Scientific Research, Vol.4, Issue 1, Jan-2017, 
 
-[2]THE TALE OF THE PAINTING ROBOT THAT DIDN’T STEAL ANYONE’S JOB  
+[2]THE TALE OF THE PAINTING ROBOT THAT DIDN’T STEAL ANYONE’S JOB ,manufacturingstories.com,A robotic arm that paints and sands things never wanted to steal Eric Magallon’s job—it wanted him to keep it.
+
+[3] AUTOMATIC WALL PAINTING ROBOT,AUTHORS-P.KEERTHANAA,K.JEEVITHA,V.NAVINA,G.INDIRA,S.JAYAMANI,PUBLISHED-international journal of innovative science
