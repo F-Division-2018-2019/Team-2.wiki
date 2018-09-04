@@ -42,7 +42,7 @@ Sr. no|From Lit. survey|Objective |
 
 
 
-### 1.1 CLIENTS  MAJOR CONCERNS 
+### 1.1 CLIENTS  MAJOR OBJECTIVES  
 
 |SLNO|OBJECTIVES|
 |----|----------|
