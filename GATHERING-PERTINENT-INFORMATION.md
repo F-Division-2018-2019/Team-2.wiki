@@ -184,3 +184,5 @@ fig[12]
 [4]AUTOMATIC WALL PAINTING ROBOT,AUTHORS-P.KEERTHANAA,K.JEEVITHA,V.NAVINA,G.INDIRA,S.JAYAMANI,PUBLISHED-international journal of innovative science
  
 [5]Autonomous Painting via MIST’s Maverick Robot,MIST (Mobile Intelligent Spraying Technologies),Scribit - Turn your wall into an interactive canvas
+
+[6]fig[1]![](https://manufacturingstories.com/wp-content/uploads/2018/02/sequence.00_01_58_15.Still008.jpg)
