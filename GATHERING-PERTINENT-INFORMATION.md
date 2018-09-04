@@ -17,8 +17,8 @@ The robot has 6 DOF(degrees of freedom)with an average reach of 1.7m and end eff
 # 2.SANDING AND PAINTING MACHINE
 ![](https://manufacturingstories.com/wp-content/uploads/2018/02/sequence.00_01_58_15.Still008.jpg)
 
-This robot was deigned in calfornia .This robot was ment to work right along side humans,delicately sanding and painting
-Things like speaker cases or cabinets for medical devices which sounded a lot like a first step towards replacing the companies workers all together every one did indeed keep their jobs today,three of the machines from universal robots handle the brute sanding and painting, while humans handle most complicated tasks like assembely some of the workers even turned into robot technicians.This is called collabarative  robotics .[2]
+This robot was deigned in California .This robot was meant to work right along side humans,delicately sanding and painting
+Things like speaker cases or cabinets for medical devices which sounded a lot like a first step towards replacing the companies workers all together every one did indeed keep their jobs today,three of the machines from universal robots handle the brute sanding and painting, while humans handle most complicated tasks like assembly some of the workers even turned into robot technicians.This is called collaborative  robotics .[2]
 
 
 
@@ -45,7 +45,7 @@ Following parts are required to construct the machine
 
 
 # FUNCTIONS OF THE PARTS
-  *  Frame: It is a base on which whole structure is mounted. The frame stand is steel welded in such a way tat it caN*
+  *  Frame: It is a base on which whole structure is mounted. The frame stand is steel welded in such a way that it can
             carry the entire robot with the control unit, battery an DC motor in the mobile platform and the IR sensor, 
             solenoid valve and the spray gun in the roller shaft. Square pipe are used for constructing frame.
 * Wheels : It is a rotary device used for forward and backward motion of robot. It is made up of nylon.Four wheels are 
@@ -55,7 +55,7 @@ Following parts are required to construct the machine
            controlled sing the DC motor such that the movement of entire robot is controlled. 
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvzVmrQI6Ax4vztjWnl0_Hy0AdOb4s56EXJmRNDNbnGGH_e28B)
-* Motor  : it is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. 
+* Motor  : It is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. 
            These devices transform electrical energy into mechanical energy. The basic principle of dc motor is same as 
            electric motor in general, the magnetic interactions between the rotor and the stator that will generate the 
            spin. DC motors are widely used in speed and direction control because control of these motors are easier than 
