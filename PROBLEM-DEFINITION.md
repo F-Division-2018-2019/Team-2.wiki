@@ -1,4 +1,4 @@
-# PROBLEM DEFINITION
+ # PROBLEM DEFINITION
 ## Introduction
 * **Need statement**- Interior Wall Designing Robot
 
@@ -85,7 +85,7 @@ Based on the information gathered through intraction with the client, initially 
 3.The machine should use only one pen.
 
 |* Problem Definition Version 
- 1.2-  Design a  machine which should write efficiently,be user friendly,must be as small as possible and .The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen|
+ 1.2-  Design a  machine which should write efficiently,be user friendly,must be as small as possible and .The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen |
 |-|
 
 ### 1.4 ESTABLISH THE FUNCTIONS
