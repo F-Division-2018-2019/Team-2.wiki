@@ -92,13 +92,13 @@ Design a  machine which should write efficiently,be user friendly,must be as sma
 
 1.The machine should function automatically.
 
-2.The machine should indicate the process of completion.
+2.The machine should indicate the process of start and completion.
 
 3.The machine should do any kinds of design.
 
 4.The machine should identify the wall.
 
-5.The machine should be movable
+5.The machine should stick and unstick to the wall.
 
 
 
