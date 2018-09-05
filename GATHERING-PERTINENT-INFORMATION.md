@@ -146,25 +146,30 @@ fig-13. maverick robot[17]
 # DIY
 
 
-* www.flickr.com
+* https://www.youtube.com/watch?v=w05EffLrX64,published-Published on Sep 15, 2015
+A final year mechanical engineering project, from the students of KLE Institute of Technology,Hubli
 
-* www.alamy.com
+* www.alamy.com ,AUTOMATIC SENSOR BASED WALL PAINTING ROBOT ,AUTHORS-Vani Mukundan1, Mohamed Sirajudeen K I2, Nidhinsha3, Sheron B Joseph4 ,PUBLISHED- International Journal of Advances in Engineering & Scientific Research, Vol.4, Issue 1, Jan-2017, 
 
-* importantevents24.com
+* importantevents24.com,spraying robot.
 
-* www.wired.com
+* www.wired.com,THE TALE OF THE PAINTING ROBOT THAT DIDN’T STEAL ANYONE’S JOB ,manufacturingstories.com,A robotic arm that paints and sands things never wanted to steal Eric Magallon’s job—it wanted him to keep it.
+
 
 * manufacturingstories.com
 
-* www.sciencedirect.com
+* www.sciencedirect.com,AUTOMATIC WALL PAINTING ROBOT,AUTHORS-P.KEERTHANAA,K.JEEVITHA,V.NAVINA,G.INDIRA,S.JAYAMANI,PUBLISHED-international journal of innovative science
 
-* www.researchgate.net
+
+* www.researchgate.net,how to make the wall painting robot
 
 * waset.org
 
-* www.robotshop.com
+* www.robotshop.com,raw materials required for making the robot.
 
-* www.sciencedaily.com
+* www.sciencedaily.com,Scribit - Turn your wall into an interactive canvas
+
+
 
 # COST ESTIMATION
 |SLNO|NAME OF THE PART|COST|
