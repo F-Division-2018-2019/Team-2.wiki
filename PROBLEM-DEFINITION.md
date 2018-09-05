@@ -16,7 +16,7 @@ There's a need of designing the interior wall. A machine is required which autom
 
 Sr. no|From Lit. survey|Objective |
 ------|--------------------|----------|
-01|Material of making|wet resistant, light weighted|
+01|Material of making|wet resistant, light weight|
 
 
 ### QUETIONS ASKED TO THE CLIENT
@@ -47,17 +47,16 @@ Sr. no|From Lit. survey|Objective |
 |----|----------|
 |01|User friendly|
 |02|as small as possible|
-|03|look good|
-|04|Writing efficiency|
+|03|Writing efficiency|
 ### 1.2 PRIORITIZE THE IDENTIFIED DESIGN OBJECTIVES
 Priority among various objectives is set through a technique called Pairwise Comparison Chart (PCC) 
 
-|OBJECTIVES|user friendly|as small as possible|writing efficiency ||SCORE|
-|----------|---------------|---------|------------------------|---------|-----|
-|user friendly|***|1|0|1|2|
-|as small as possible|0|***|0|1|1|
-|writing efficiency|1|1|***|1|3|
-||0|0|0|***|0|
+|OBJECTIVES|user friendly|as small as possible|writing efficiency |SCORE|
+|----------|-------------|--------------------|-------------------|-----|
+|user friendly|***|1|0|1|
+|as small as possible|0|***|0|0|
+|writing efficiency|1|1|***|2|
+
 
 Rank wise objectives in order of decreasing value of importance and the list is 
 
@@ -67,13 +66,12 @@ Rank wise objectives in order of decreasing value of importance and the list is
 
 3.as small as possible
 
-4.look good
 
 Based on the information gathered through intraction with the client, initially survey and completing phase 1.1 The problem definition is formulated as follows 
 
-   ## Problem Definition Version  1.1- 
+   ## Problem Definition Version  1.1
 
-Design a  machine which should write efficiently,be user friendly,must be as small as possible and  
+Design a  machine which should write efficiently,be user friendly,must be as small as possible.  
 
 
 
@@ -85,9 +83,9 @@ Design a  machine which should write efficiently,be user friendly,must be as sma
 
 3.The machine should use only one pen.
 
- ## Problem Definition Version 1.2-
+ ## Problem Definition Version 1.2
 
-  Design a  machine which should write efficiently,be user friendly,must be as small as possible and .The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen 
+  Design a  machine which should write efficiently,be user friendly,must be as small as possible.The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen 
 
 
 ### 1.4 ESTABLISH THE FUNCTIONS
@@ -105,6 +103,6 @@ Design a  machine which should write efficiently,be user friendly,must be as sma
 
 
 
-##  Problem Definition Version 1.3- 
+##  Problem Definition Version 1.3
 
- Design a  machine which should write efficiently,be user friendly,must be as small as possible and .The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen.The machine should function automatically, it should indicate the process of completion,should do any kind of design,should identify the wall and should be movable
+ Design a  machine which should write efficiently,be user friendly,must be as small as possible.The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen.The machine should function automatically, it should indicate the process of completion,should do any kind of design,should identify the wall and should be movable
