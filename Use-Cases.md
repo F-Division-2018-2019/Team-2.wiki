@@ -1,6 +1,13 @@
 ## Use Cases Identified
-* Switch On
+* Turn On
 * Input of required design
 * Sketching and designing
 * Changing the pen
-* Switch off
+* Turn off
+
+## Use Case:Turn on
+Steps|User actions|Machine actions |
+-----|------------|---------------------|
+01|Power Supply | |
+02|Switch on machine | |
+03| |Supply electricity to all components |
