@@ -19,7 +19,7 @@ Steps|User actions |Machine actions |
 02| |Accepting the data|
 03| |Processing the data|
 
-## Process of designing
+## Use case:Process of designing
 Steps|User actions |Machine actions |
 -----|-------------|--------------------|
 01|Manual settings ||
@@ -27,14 +27,14 @@ Steps|User actions |Machine actions |
 03||Sticking and adjusting to required height of wall|
 04||Designing the wall|
 
-## Changing the pen
+## Use case:Changing the pen
 Steps|User actions |Machine actions |
 -----|-------------|--------------------|
 01||Notify exhaustion of ink|
 02|Change the pen| |
 03||Indication of being ready to work again |
 
-## Turning off
+## Use case:Turning off
 Steps|User actions |Machine actions |
 -----|-------------|-----------------|
 01||Indicate process of completion |
