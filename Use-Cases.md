@@ -26,3 +26,17 @@ Steps|User actions |Machine actions |
 02| |Indicate the process of beginning |
 03||Sticking and adjusting to required height of wall|
 04||Designing the wall|
+
+## Changing the pen
+Steps|User actions |Machine actions |
+-----|-------------|--------------------|
+01||Notify exhaustion of ink|
+02|Change the pen| |
+03||Indication of being ready to work again |
+
+## Turning off
+Steps|User actions |Machine actions |
+-----|-------------|-----------------|
+01||Indicate process of completion |
+02||Stop working |
+03|switch off the machine ||
