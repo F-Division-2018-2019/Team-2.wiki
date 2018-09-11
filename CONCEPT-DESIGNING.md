@@ -40,3 +40,11 @@ Steps|User actions |Machine actions |
 01||Indicate process of completion |
 02||Stop working |
 03|switch off the machine ||
+
+
+# Black Box 
+
+
+
+
+![](https://user-images.githubusercontent.com/42738868/45356298-8ac0e800-b5e0-11e8-96ff-ee114eda4291.png)
