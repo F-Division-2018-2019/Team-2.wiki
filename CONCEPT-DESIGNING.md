@@ -19,7 +19,7 @@ Steps|User actions |Machine actions |
 02| |Accepting the data|
 03| |Processing the data|
 
-## Use case:Process of designing
+## Use case: Sketching and  designing
 Steps|User actions |Machine actions |
 -----|-------------|--------------------|
 01|Manual settings ||
