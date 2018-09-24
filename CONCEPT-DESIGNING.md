@@ -41,6 +41,9 @@ Steps|User actions |Machine actions |
 02||Stop working |
 03|switch off the machine ||
 
+# Use case diagram
+
+
 
 # Black Box 
 
