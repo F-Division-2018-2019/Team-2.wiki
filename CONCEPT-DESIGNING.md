@@ -52,3 +52,7 @@ Steps|User actions |Machine actions |
 
 
 ![](https://user-images.githubusercontent.com/42738868/45356298-8ac0e800-b5e0-11e8-96ff-ee114eda4291.png)
+
+# Glass box
+
+![]https://user-images.githubusercontent.com/42738868/45962493-98de2200-c03e-11e8-9a9c-130fc5d76258.png
