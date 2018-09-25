@@ -17,7 +17,7 @@
 |----------|---------|
 |safety||
 |ease of use||
-|poartability||
+|portability||
 |use of standard parts||
 |cost||
 
@@ -28,7 +28,7 @@
 |----------|--------------|--------------|--------------|
 |SAFETY||||
 |EASE OF USE||||
-|POARTABILITY||||
+|PORTABILITY||||
 |USE OF STANDARD PARTS||||
 |COST||||
 |+ SCORE||||
@@ -44,7 +44,7 @@ The best design selected is _______________.
 |---------|---------|-----------|-------------|
 |1|SAFETY||||
 ||EASE OF USE||||
-||POARTABILITY||||
+||PORTABILITY||||
 ||USE OF STANDARD PARTS||||
 ||COST||||
 
@@ -53,6 +53,6 @@ The best design selected is _______________.
 |---------|---------|-----------|-------------|
 |2|SAFETY||||
 ||EASE OF USE||||
-||POARTABILITY||||
+||PORTABILITY||||
 ||USE OF STANDARD PARTS||||
 ||COST||||
