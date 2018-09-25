@@ -1,4 +1,4 @@
-# IDENTIFIED AND PRIORITISED OBJECTIVES
+## IDENTIFIED AND PRIORITISED OBJECTIVES
 
 1.Safety
 
@@ -11,7 +11,7 @@
 5.Cost
 
 
-# ASSIGN WEIGHTAGE FOR THE STATED OBJECTIVES
+##  ASSIGN WEIGHTAGE FOR THE STATED OBJECTIVES
 
 |OBJECTIVES|WEIGHTAGE|
 |----------|---------|
@@ -22,7 +22,7 @@
 |cost||
 
 
-# PUGH CHART 
+##  PUGH CHART 
 
 |OBJECTIVES| DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3|
 |----------|--------------|--------------|--------------|
@@ -34,3 +34,23 @@
 |+ SCORE||||
 |-SCORE||||
 |TOTAL||||
+
+
+## JUSTIFICTIONS:
+
+|DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|---------|---------|-----------|-------------|
+|1|SAFETY||||
+||EASE OF USE||||
+||POARTABILITY||||
+||USE OF STANDARD PARTS||||
+||COST||||
+
+
+|DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|---------|---------|-----------|-------------|
+|2|SAFETY||||
+||EASE OF USE||||
+||POARTABILITY||||
+||USE OF STANDARD PARTS||||
+||COST||||
