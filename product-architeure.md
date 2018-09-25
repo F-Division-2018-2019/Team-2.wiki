@@ -12,3 +12,21 @@ The subunits identified are as follows:
 ||data flow|yes|yes|
 ||energy flow|no|no|
 ||spatial flow|yes|no|
+
+
+|subunit|flow|pen unit|interfacing unit|
+|-------|----|-------------|----------------|
+|movement unit|material flow|no|no|
+||data flow|yes|yes|
+||energy flow|no|no|
+||spatial flow|yes|no|
+
+
+
+
+|subunit|flow|pen unit|movement unit|
+|-------|----|-------------|----------------|
+|interfacing unit|material flow|no|no|
+||data flow|yes|yes|
+||energy flow|no|no|
+||spatial flow|yes|no|
