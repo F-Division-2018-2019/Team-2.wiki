@@ -36,6 +36,8 @@
 |TOTAL||||
 
 
+The best design selected is _______________.
+
 ## JUSTIFICTIONS:
 
 |DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
