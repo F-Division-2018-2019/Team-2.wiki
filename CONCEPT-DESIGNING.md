@@ -67,3 +67,6 @@ Steps|User actions |Machine actions |
 # Design 1
 
 ![](https://user-images.githubusercontent.com/42738868/46012978-6ab51c80-c0e8-11e8-9290-b092824e11d3.png)
+
+#Design 2
+
