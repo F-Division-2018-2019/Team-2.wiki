@@ -20,3 +20,17 @@
 |poartability||
 |use of standard parts||
 |cost||
+
+
+# PUGH CHART 
+
+|OBJECTIVES| DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3|
+|----------|--------------|--------------|--------------|
+|SAFETY||||
+|EASE OF USE||||
+|POARTABILITY||||
+|USE OF STANDARD PARTS||||
+|COST||||
+|+ SCORE||||
+|-SCORE||||
+|TOTAL||||
