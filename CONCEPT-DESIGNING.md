@@ -56,3 +56,7 @@ Steps|User actions |Machine actions |
 # Glass box
 
 ![](https://user-images.githubusercontent.com/42738868/45962493-98de2200-c03e-11e8-9a9c-130fc5d76258.png)
+
+# Morphological Chart
+
+![](https://user-images.githubusercontent.com/42738868/46012333-85869180-c0e6-11e8-9470-d724b9af47fb.png)
