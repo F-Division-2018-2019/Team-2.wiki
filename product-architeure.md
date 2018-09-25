@@ -1,6 +1,27 @@
 CLUSTERING OF SUB SYSTEM
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 The subunits identified are as follows:
 * pen unit.
 
