@@ -3,7 +3,7 @@ CLUSTERING OF SUBSYSTEM
 
 
 
-![](https://user-images.githubusercontent.com/42677425/46172083-1f556680-c2c0-11e8-9789-a7e50a4526f5.png)
+![](https://user-images.githubusercontent.com/42738868/46542456-18d87780-c8dc-11e8-9797-68346bbbbcf6.png)
 
 
 
