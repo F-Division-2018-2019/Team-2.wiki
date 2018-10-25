@@ -5,5 +5,5 @@
 |2|stepper motor|
 |3|Aurdino|
 |4|Base|
-|5|Clamps|
+|5|Clamps|Metals||2|
 |6|Nuts and Bolts|
