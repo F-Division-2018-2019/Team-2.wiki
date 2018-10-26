@@ -56,3 +56,12 @@ The best design selected is _______________.
 ||PORTABILITY||||
 ||USE OF STANDARD PARTS||||
 ||COST||||
+
+
+| DESIGN NO| OBJECTIVE| SCORE GIVEN|JUSTIFICATION|
+|----------|----------|------------|-----------|
+|3|SAFETY| | | |
+| |EASE OF USE| | | |
+| |PORTABILITY| | | |
+| |USE OF STANDARD PARTS||||
+|| COST||||
