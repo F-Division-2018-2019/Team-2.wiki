@@ -66,3 +66,5 @@ The best design selected is Design 2.
 ||Portability||||
 ||Use of standard parts||||
 ||Cost||||
+
+# According to the PUGH chart, design 1 scores the highest and is the best among the 4 designs. So, design 1 is selected .
