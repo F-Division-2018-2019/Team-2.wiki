@@ -26,42 +26,43 @@
 
 |OBJECTIVES| DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3|
 |----------|--------------|--------------|--------------|
-|SAFETY||||
-|EASE OF USE||||
-|PORTABILITY||||
-|USE OF STANDARD PARTS||||
-|COST||||
-|+ SCORE||||
-|-SCORE||||
-|TOTAL||||
+|Safety||||
+|Ease of use||||
+|Portability||||
+|Use of standard parts||||
+|Cost||||
+|+ Score||||
+|-Score||||
+|Total||||
 
 
-The best design selected is _______________.
+The best design selected is Design 2.
 
 ## JUSTIFICTIONS:
 
 |DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------|---------|-----------|-------------|
-|1|SAFETY||||
-||EASE OF USE||||
-||PORTABILITY||||
-||USE OF STANDARD PARTS||||
-||COST||||
+|1|Safety||||
+||Ease of use||||
+||Portability||||
+||Use of standard parts||||
+||Cost||||
+
 
 
 |DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------|---------|-----------|-------------|
-|2|SAFETY||||
-||EASE OF USE||||
-||PORTABILITY||||
-||USE OF STANDARD PARTS||||
-||COST||||
+|2|Safety||||
+||Ease of use||||
+||Portability||||
+||Use of standard parts||||
+||Cost||||
 
 
 | DESIGN NO| OBJECTIVE| SCORE GIVEN|JUSTIFICATION|
 |----------|----------|------------|-----------|
-|3|SAFETY| | | |
-| |EASE OF USE| | | |
-| |PORTABILITY| | | |
-| |USE OF STANDARD PARTS||||
-|| COST||||
+|3|Safety||||
+||Ease of use||||
+||Portability||||
+||Use of standard parts||||
+||Cost||||
