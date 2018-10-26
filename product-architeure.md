@@ -3,6 +3,16 @@
 2. Precision
 3. Maintenance
 4. Cost
+5. User friendly
+
+## Weightage for the objectives
+Objectives| Weightage|
+|------------|----------|
+| Ease of use|        |
+| Precision|          |
+|Maintenance|      |
+|Cost  |    |
+|User friendly|   |
 
 
 CLUSTERING OF SUBSYSTEM
