@@ -1,3 +1,10 @@
+## Identified and prioritised objectives
+1. Ease of use
+2. Precision
+3. Maintenance
+4. Cost
+
+
 CLUSTERING OF SUBSYSTEM
 
 
