@@ -1,5 +1,5 @@
 ## Problem Definition
-
+Design a machine which should write efficiently,be user friendly,must be as small as possible.The machine must be constructed within Rs 4000 , should work for a minimum of 3 hours continuously and machine should use only one pen.The machine should function automatically, it should indicate the process of start and completion,should do any kind of design, should fix and unfix to the wall and should move in all possible directions.
 
 
 
