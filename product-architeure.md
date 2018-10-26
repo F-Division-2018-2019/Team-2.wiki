@@ -15,7 +15,7 @@ Objectives| Weightage|
 |User friendly|   |
 
 
-CLUSTERING OF SUBSYSTEM
+## Clustering of subsystems
 
 
 
@@ -44,7 +44,8 @@ CLUSTERING OF SUBSYSTEM
 
 
 
-The subunits identified are as follows:
+## Subsystem identified
+The subsystem identified are as follows:
 * pen unit.
 
 * movement unit.
@@ -52,27 +53,27 @@ The subunits identified are as follows:
 * interfacing unit.
 
 
-|subunit|flow|movement unit|interfacing unit|
+|Subsystem|Flow|Movement unit|Interfacing unit|
 |-------|----|-------------|----------------|
-|pen unit|material flow|no|no|
-||data flow|yes|yes|
-||energy flow|no|no|
-||spatial flow|yes|no|
+|Pen unit|Material flow|no|no|
+||Data flow|yes|yes|
+||Energy flow|no|no|
+||Spatial flow|yes|no|
 
 
-|subunit|flow|pen unit|interfacing unit|
+|Subsystem|Flow|Pen unit|Interfacing unit|
 |-------|----|-------------|----------------|
-|movement unit|material flow|no|no|
-||data flow|yes|yes|
-||energy flow|no|no|
-||spatial flow|yes|no|
+|Movement unit|Material flow|no|no|
+||Data flow|yes|yes|
+||Energy flow|no|no|
+||Spatial flow|yes|no|
 
 
 
 
-|subunit|flow|pen unit|movement unit|
+|Subsystem|Flow|Pen unit|Movement unit|
 |-------|----|-------------|----------------|
-|interfacing unit|material flow|no|no|
-||data flow|yes|yes|
-||energy flow|no|no|
-||spatial flow|yes|no|
+|Interfacing unit|Material flow|no|no|
+||Data flow|yes|yes|
+||Energy flow|no|no|
+||Spatial flow|yes|no|
