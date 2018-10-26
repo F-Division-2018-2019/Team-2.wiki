@@ -69,4 +69,4 @@ The best design selected is Design 2.
 
 # According to the PUGH chart, design 1 scores the highest and is the best among the 4 designs. So, design 1 is selected .
 
-![https://user-images.githubusercontent.com/42738868/47577654-101c1400-d965-11e8-9052-5e2d79800cf6.png]
+![](https://user-images.githubusercontent.com/42738868/47577654-101c1400-d965-11e8-9052-5e2d79800cf6.png)
