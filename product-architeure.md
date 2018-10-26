@@ -14,6 +14,17 @@ Objectives| Weightage|
 |Cost  |    |
 |User friendly|   |
 
+## Pugh chart
+| Objectives| Weightage| Design 1| Design 2| Design 3|
+|---------|----------|--------|---------|-------|
+| Ease of use|       |         |          |        |
+| Precision|          |        |            |       |
+| Maintenance|       |          |          |      |     
+| Cost|               |          |          |          |
+| User friendly|     |     |     |      |
+| +Score|   |    | | |
+| -Score|    |       |    |       |
+| Total score| |           |      |      |
 
 ## Clustering of subsystems
 
