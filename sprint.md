@@ -5,4 +5,3 @@
 
 
 ## FLOW CHART
-DC MOTOR
