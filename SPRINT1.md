@@ -5,3 +5,4 @@
 |2|Servo MOtor|--|--|1|--|
 |3|Clamps|Metals|--|2|--|
 |4|Nuts and Bolts|Metals|M2x25mm|16|--|
+|5|Pen| | |1 | |
