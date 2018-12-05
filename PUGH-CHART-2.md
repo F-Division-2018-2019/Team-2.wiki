@@ -31,7 +31,7 @@
 |Precision|3|-|++|Datum|
 |Use of standard parts|4|0|+|Datum|
 |Cost|6|+|0|Datum|
-|+ Score|+6|24||
+|+ Score|+6|+24||
 |-Score|-3|0||
 |Total|+3|+24||
 
