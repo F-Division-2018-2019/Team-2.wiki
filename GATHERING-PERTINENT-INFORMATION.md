@@ -1,4 +1,4 @@
-# INTRODUCTION
+1. # INTRODUCTION
 The development of service robots became popular recently due to fact that the society needs robots to relax humans from tedious and dangerous jobs.With the help of the robot every process is getting easy.Despite the advances in robotics and its wide spreading applications interior wall painting has shared little in research activities. The painting chemicals can cause hazards to the human painters such as eye and respiratory system problems. Also the nature of painting procedure that requires repeated work and hand rising makes it boring,time and effort consuming. These factors motivate the development of an automated robotic painting system. When construction workers and robots are properly integrated in building tasks,the whole construction process can be better managed and savings in human labour and timing are obtained as a consequence.
 # EXISTING SOLUTIONS FOR THE PROBLEM
 # 1.TAMIR
@@ -34,9 +34,9 @@ Spray painting machine works on electricity it is used to paint cars,small porti
 # PARTS OF THE MACHINE
 
 Following parts are required to construct the machine
-**Arduino Board
-**L298N Motor driver 
-**Stepper Motor- NEMA-17
+*1. Arduino Board
+*2.L298N Motor driver 
+*3.Stepper Motor- NEMA-17
 **Servo Motor
 **GT2 Pulley 16 Teeth Set 
 **Timing Belt-2 meter
