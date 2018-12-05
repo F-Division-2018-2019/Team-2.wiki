@@ -70,7 +70,11 @@ fig-4. Motor[9]
 
 ![](https://user-images.githubusercontent.com/42738868/49497799-4c5d6100-f88f-11e8-9b85-b11cfd115e54.jpg)
 
-*SERVO MOTOR
+*SERVO MOTOR:
+A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
+
+
+
 ![servo motor](https://user-images.githubusercontent.com/42738868/49498313-a6125b00-f890-11e8-8250-836c6dfeb0dc.jpg)
 
 
