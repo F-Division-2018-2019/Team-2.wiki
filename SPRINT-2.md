@@ -1,7 +1,7 @@
 |SI.No|Part Name|Materials With Which the part is made up of|Description about part|Quantity Requried|Fabrication process if needed|
 |-----|---------|-------------------------------------------|----------------------|-----------------|----------------------------|
-|1|Timing Belt|
-|2|Arduino Uno|
-|3|L298N MotorDriver|
-|4|Jumper Wires|
-|5|single Stand Wires|
+|1|Timing Belt|Rubber Belt|2 meters|1|Cutting|
+|2|Arduino Uno|-|-|1|-|
+|3|L298N MotorDriver|-|-|1|-|
+|4|Jumper Wires|-|-|15|-|
+|5|single Stand Wires| |1 meter|1|Cutting|
