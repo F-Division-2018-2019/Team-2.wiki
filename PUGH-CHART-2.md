@@ -24,13 +24,13 @@
 
 ##  PUGH CHART 
 
-|OBJECTIVES| DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3|
-|----------|--------------|--------------|--------------|
-|Safety|0|++|Datum|
-|Ease of use|0|0|Datum|
-|Precision|-|++|Datum|
-|Use of standard parts|0|+|Datum|
-|Cost|-|0|Datum|
+|OBJECTIVES|WEIGHTAGE| DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3|
+|----------|---------|--------------|--------------|--------------|
+|Safety||0|++|Datum|
+|Ease of use||0|0|Datum|
+|Precision||-|++|Datum|
+|Use of standard parts||0|+|Datum|
+|Cost||-|0|Datum|
 |+ Score||||
 |-Score||||
 |Total||||
