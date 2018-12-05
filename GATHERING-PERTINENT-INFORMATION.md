@@ -76,6 +76,12 @@ A servomotor is a rotary actuator or linear actuator that allows for precise con
 
 
 ![servo motor](https://user-images.githubusercontent.com/42738868/49498313-a6125b00-f890-11e8-8250-836c6dfeb0dc.jpg)
+*TIMING BELT:
+A timing belt, timing chain or cambelt is a part of an internal combustion engine that synchronizes the rotation of the crankshaft and the camshaft, so that the engine's valves open and close at the proper times during each cylinder's intake and exhaust strokes. In an interference engine the timing belt or chain is also critical to preventing the piston from striking the valves
+
+
+![timing belt](https://user-images.githubusercontent.com/42738868/49498734-0d7cda80-f892-11e8-91e7-b1648688e7e6.jpg)
+
 
 
 * Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
