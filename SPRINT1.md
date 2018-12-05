@@ -8,3 +8,4 @@
 |5|Clamps|ar||2|--|
 |6|Nuts and Bolts|Metals|M2*25mm|16|--|
 |7|Jumper Wires|     |    |   |
+|8|Pully|
