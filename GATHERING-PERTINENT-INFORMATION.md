@@ -34,19 +34,19 @@ Spray painting machine works on electricity it is used to paint cars,small porti
 # PARTS OF THE MACHINE
 
 Following parts are required to construct the machine
-*1. Arduino Board
-*2.L298N Motor driver 
-*3.Stepper Motor- NEMA-17
-**Servo Motor
-**GT2 Pulley 16 Teeth Set 
-**Timing Belt-2 meter
-**DC Power Supply 
-**Adapter Power Supply
-**Board Marker Pen
-**Jumper Wires 
-**Lead Weight 
-**Bread board
-**clamps and bearings.[3]
+* Arduino Board
+* L298N Motor driver 
+* Stepper Motor- NEMA-17
+* Servo Motor
+* GT2 Pulley 16 Teeth Set 
+* Timing Belt-2 meter
+* DC Power Supply 
+* Adapter Power Supply
+* Board Marker Pen
+* Jumper Wires 
+* Lead Weight 
+* Bread board
+* clamps and bearings.[3]
 
 
 # FUNCTIONS OF THE PARTS
@@ -89,6 +89,8 @@ It is simply a device contains a circuit that converts 220–110V AC to 12 V DC.
 
 
 ![adapter](https://user-images.githubusercontent.com/42738868/49499083-2043df00-f893-11e8-8b0c-107fad8b11da.jpg)
+
+
 *STEPPER MOTOR NEMA 17:
 NEMA 17 stepper motor is a stepper motor type specified by NEMA. NEMA 17 steppers have a 1.7 x 1.7 inch faceplate. NEMA 17 steppers have usually more torque than the smaller variants, such as NEMA 14. NEMA 17 steppers are commonly used in 3D-printers.
 
@@ -117,7 +119,7 @@ fig- 9. Bearing[14]
 
 * Battery : In order to provide supply to the controller unit battery is used. Lead acid battery is used in this project. The lead acid battery is a rechargeable battery. Despite having a very low energy to weight ratio and a low energy to volume ratio their ability to supply high surge currents means that the cells maintain a relatively large power to weight ratio. These features along with their low cost make them attractive for use in motor vehicles to provide the high current required by automobiles starter motors.[5]
 
-![](https://user-images.githubusercontent.com/42738868/49501119-2b4d3e00-f898-11e8-9a60-46281d49f61d.jpg)
+![](
 
 fig-10.- Battery[15]
 
