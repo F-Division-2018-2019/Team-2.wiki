@@ -50,20 +50,8 @@ Following parts are required to construct the machine
 
 
 # FUNCTIONS OF THE PARTS
-  *  Frame: It is a base on which whole structure is mounted. The frame stand is steel welded in such a way that it can
-            carry the entire robot with the control unit, battery an DC motor in the mobile platform and the IR sensor, 
-            solenoid valve and the spray gun in the roller shaft. Square pipe are used for constructing frame.
-* Wheels : It is a rotary device used for forward and backward motion of robot. It is made up of nylon.Four wheels are 
-           attached to the frame stand in order to move the robot in directions specified. the movement of these wheels 
-           are controlled by the dc motor rotation which is controlled by the micro controller. since it is obvious that 
-           if either the movement of front or back wheels are controlled automatically the movement of the back wheels are 
-           controlled sing the DC motor such that the movement of entire robot is controlled. 
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvzVmrQI6Ax4vztjWnl0_Hy0AdOb4s56EXJmRNDNbnGGH_e28B)
-
-fig-3. Wheels[8]
-
-* Motor  : It is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. 
+  
+*  DC Motor  : It is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. 
            These devices transform electrical energy into mechanical energy. The basic principle of dc motor is same as 
            electric motor in general, the magnetic interactions between the rotor and the stator that will generate the 
            spin. DC motors are widely used in speed and direction control because control of these motors are easier than 
@@ -74,18 +62,6 @@ fig-3. Wheels[8]
 
 fig-4. Motor[9]
 
-* IR sensor : IR(infrared) is th typical light source being used in thye sensor for robot to detect opaque object. in this nproject, no programmimg, controller and soldering are required. th basic principle of IR sensor is based on an IR emitter and IR recive. IR emitter will emit infrared continously whn powr is supplie to it. on the hand, the IR reciveer will be connected and prform the task of a voltage divider. IR reciever can be imagine as a transistor with its base currnt determine by the intensity of IR lighrt recieved.
-
-![](https://c1.staticflickr.com/4/3703/10779491705_3bb256129c_b.jpg)
-
-fig-5. IR sensor[10]
-
-* Control unit : The controller unit is used to control the DC motors and the movement of spray gun fitter on the conveyor belt. Controller unit is provided with 12V signal and as soon as supply is ON. The controller sets to setting mode and the moving and painting distances are given as input to the controller. The controller controls the rotation of DC motor base on the distances given in order to control the wheel and the conveyor belt moves and the spray gun goes to ON condition and if the conveyor belt stops, the spray gun goes to OFF condition.It contains relays for the control of forward and backward movements of DC motors.
-
-* Single Acting 3/2 Solenoid Valve
-A solenoid is an electrical device tat converts electrical energy into straight line motion and force. These are also used to operate a mechanical operation which in turn operates the valve mechanism. Solenoids may be push or pull type. The push type solenoid is one in which the plunger is pushed when  the solenoid is energized electrically.The pull type solenoid is one in which the plunger is pulled when the solenoid is energized. The solenoid control valve is used to control the flow directions is called cut off valve or solenoid valve. This solenoid cut off valve is controlled by the electronic control unit.
-![](https://c1.staticflickr.com/2/1450/25723838601_a215364f89_n.jpg)
-fig-6. Solonoid valve[11]
 
 * Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
@@ -100,7 +76,7 @@ fig-7. Gears[12]
 
 fig-8. Shaft[13]
 
-* Bearing : It is a part of machine that allows one part rotate over another or move in contact with another part ith as 
+* Bearing : It is a part of machine that allows one part rotate over another or move in contact with another part it has 
            little friction as possible. Ball bearings are used.
 
 ![](https://www.publicdomainpictures.net/pictures/250000/velka/ball-bearing.jpg)
