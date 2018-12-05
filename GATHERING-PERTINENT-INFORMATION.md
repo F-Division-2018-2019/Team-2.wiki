@@ -97,13 +97,6 @@ NEMA 17 stepper motor is a stepper motor type specified by NEMA. NEMA 17 stepper
 ![stepper motor](https://user-images.githubusercontent.com/42738868/49499394-ecb58480-f893-11e8-932f-477622c211f4.jpg)
 
 
-* Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
-            reduction of speed.
-![](https://c1.staticflickr.com/7/6082/6135487397_45860f7e4f_b.jpg)
-
-fig-7. Gears[12]
-
-
 * Shaft : It is rotating machine element which is used to transmit power from gear box to wheel.
 
 ![](https://c1.staticflickr.com/7/6096/6263786067_b314697bb0_b.jpg)
