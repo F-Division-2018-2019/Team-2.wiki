@@ -8,8 +8,9 @@
 
 ## Drawbacks of existing solutions
 1. Tamir is heavy. (weighs upto 40kg)
-2. Sanding and painting robot cannot fix to the wall and it is costly.
-3. Spray painting robot 
+2. In Sanding and painting robot, to change the colour, whole paint should be changed.
+3. In spray painting robot,it cannot fix to the wall and it is costly. 
+
 
 
 
