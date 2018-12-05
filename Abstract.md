@@ -12,7 +12,7 @@
 3. In spray painting robot,it cannot fix to the wall and it is costly.   
 
 ## Overcoming of drawbacks by our robot
-The robot is light weighted,to change the colour only pen should be changed and using of timing belt have helped the robot to get attached to the wall
+The robot is light weighted,to change the colour only pen should be changed and using of timing belt have helped the robot to get attached to the wall.The cost of making this product is less compared to other existing solutions.
 
 
 
