@@ -51,22 +51,20 @@ Following parts are required to construct the machine
 
 # FUNCTIONS OF THE PARTS
   
-*  DC Motor  : It is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. 
-           These devices transform electrical energy into mechanical energy. The basic principle of dc motor is same as 
-           electric motor in general, the magnetic interactions between the rotor and the stator that will generate the 
-           spin. DC motors are widely used in speed and direction control because control of these motors are easier than 
-           other motors. The motion of a C motors is controlled using a DC drive. DC drive changes the speed and direction 
-           of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
+*  DC Motor  : 
+It is electric DC motor of 12V. DC motors are the part of electric motors using DC power as energy source. These devices transform electrical energy into mechanical energy. The basic principle of dc motor is same as electric motor in general, the magnetic interactions between the rotor and the stator that will generate the spin. DC motors are widely used in speed and direction control because control of these motors are easier than other motors. The motion of a C motors is controlled using a DC drive. DC drive changes the speed and direction of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
 
 ![](https://aws.robu.in/wp-content/uploads/2015/10/robu-2.jpg)
 
 fig-4. Motor[9]
 
-* Arduino UNO : The Arduino UNO is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.The board has 14 Digital pins, 6 Analog pins, and programmable with the Arduino IDE (Integrated Development Environment) via a type B USB cable.It can be powered by a USB cable or by an external 9 volt battery, though it accepts voltages between 7 and 20 volts. It is also similar to the Arduino Nano and Leonardo
+* Arduino UNO : 
+The Arduino UNO is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.The board has 14 Digital pins, 6 Analog pins, and programmable with the Arduino IDE (Integrated Development Environment) via a type B USB cable.It can be powered by a USB cable or by an external 9 volt battery, though it accepts voltages between 7 and 20 volts. It is also similar to the Arduino Nano and Leonardo
 
 ![](https://user-images.githubusercontent.com/42738868/49497053-73b32e80-f88d-11e8-999a-2a747183dd44.jpg)
 
-* L298N Motor driver: The L298N is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage , high current dual full-bridge driver de-signed to accept standard TTL logic level sand drive inductive loads such as relays, solenoids, DC and stepping motors. Two enable inputs are provided to enable or disable the device independently of the in-put signals .The emitters of the lower transistors of each bridge are connected together rand the corresponding external terminal can be used for the connection of an external sensing resistor. An additional Supply input is provided so that the logic works at a lower voltage.
+* L298N Motor driver: 
+The L298N is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage , high current dual full-bridge driver de-signed to accept standard TTL logic level sand drive inductive loads such as relays, solenoids, DC and stepping motors. Two enable inputs are provided to enable or disable the device independently of the in-put signals .The emitters of the lower transistors of each bridge are connected together rand the corresponding external terminal can be used for the connection of an external sensing resistor. An additional Supply input is provided so that the logic works at a lower voltage.
 
 ![](https://user-images.githubusercontent.com/42738868/49497799-4c5d6100-f88f-11e8-9b85-b11cfd115e54.jpg)
 
@@ -97,33 +95,30 @@ NEMA 17 stepper motor is a stepper motor type specified by NEMA. NEMA 17 stepper
 ![stepper motor](https://user-images.githubusercontent.com/42738868/49499394-ecb58480-f893-11e8-932f-477622c211f4.jpg)
 
 
-* Shaft : It is rotating machine element which is used to transmit power from gear box to wheel.
+*CLAMP:
+A clamp is a fastening device used to hold or secure objects tightly together to prevent movement or separation through the application of inward pressure.There are many types of clamps available for many different purposes. Some are temporary, as used to position components while fixing them together, others are intended to be permanent.  A physical clamp of this type is also used to refer to an obscure investment banking term; notably "fund clamps." 
 
-![](https://c1.staticflickr.com/7/6096/6263786067_b314697bb0_b.jpg)
+![clamp](https://user-images.githubusercontent.com/42738868/49504214-39eb2380-f89f-11e8-8149-8ebaed8027a9.jpg)
 
-fig-8. Shaft[13]
 
-* Bearing : It is a part of machine that allows one part rotate over another or move in contact with another part it has 
-           little friction as possible. Ball bearings are used.
+
+* Bearing : 
+It is a part of machine that allows one part rotate over another or move in contact with another part it has little friction as possible. Ball bearings are used.
 
 ![](https://user-images.githubusercontent.com/42738868/49501119-2b4d3e00-f898-11e8-9a60-46281d49f61d.jpg)
 
 fig- 9. Bearing[14]
 
-* Battery : In order to provide supply to the controller unit battery is used. Lead acid battery is used in this project. The lead acid battery is a rechargeable battery. Despite having a very low energy to weight ratio and a low energy to volume ratio their ability to supply high surge currents means that the cells maintain a relatively large power to weight ratio. These features along with their low cost make them attractive for use in motor vehicles to provide the high current required by automobiles starter motors.[5]
-
-![](https://user-images.githubusercontent.com/42738868/49502745-c693e280-f89b-11e8-9142-a2c18fe6847f.jpg)
-
-fig-10.- Battery[15]
 
 * Pulley:
-
- Pulley is a wheel with a groove along its edge for holding a rope. It is a simple machine that helps to change the direction and point of application of a pulling force. Pulleys are usually used in sets designed to reduce the amount of force needed to lift a load. The magnitude of the force is reduced,but must act through finger distance. Pulleys can be found in many different applications around us. Not only are they used for the obvious lifting of objects, such a away cranes, but they are also used in modern automobiles and airplanes. Pulleys are also essential for most machines in some form or other
+Pulley is a wheel with a groove along its edge for holding a rope. It is a simple machine that helps to change the direction and point of application of a pulling force. Pulleys are usually used in sets designed to reduce the amount of force needed to lift a load. The magnitude of the force is reduced,but must act through finger distance. Pulleys can be found in many different applications around us. Not only are they used for the obvious lifting of objects, such a away cranes, but they are also used in modern automobiles and airplanes. Pulleys are also essential for most machines in some form or other
 
 ![](https://user-images.githubusercontent.com/42738868/49500774-71ee6880-f897-11e8-8d25-aadc22bdb116.jpg)
 
 fig-11. Pulley[18]
 
+* Jumper wires:
+A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
 # Direct Solutions
 
