@@ -68,34 +68,34 @@ The L298N is an integrated monolithic circuit in a 15- lead Multiwatt and PowerS
 
 ![](https://user-images.githubusercontent.com/42738868/49497799-4c5d6100-f88f-11e8-9b85-b11cfd115e54.jpg)
 
-*Servo motor:
+* Servo motor:
 A servomotor is a rotary actuator or linear actuator that allows for precise control of angular or linear position, velocity and acceleration.It consists of a suitable motor coupled to a sensor for position feedback. It also requires a relatively sophisticated controller, often a dedicated module designed specifically for use with servomotors.
 
 
 
 ![servo motor](https://user-images.githubusercontent.com/42738868/49498313-a6125b00-f890-11e8-8250-836c6dfeb0dc.jpg)
 
-*Timing belt:
+* Timing belt:
 A timing belt, timing chain or cambelt is a part of an internal combustion engine that synchronizes the rotation of the crankshaft and the camshaft, so that the engine's valves open and close at the proper times during each cylinder's intake and exhaust strokes. In an interference engine the timing belt or chain is also critical to preventing the piston from striking the valves
 
 
 ![timing belt](https://user-images.githubusercontent.com/42738868/49498734-0d7cda80-f892-11e8-91e7-b1648688e7e6.jpg)
 
 
-*Adapter:
+* Adapter:
 It is simply a device contains a circuit that converts 220–110V AC to 12 V DC.A 12V (12 Volt) adapter is a certain power supply that could be plugged into the utility socket, at 110–220 volts AC, and provide 12 V output
 
 
 ![adapter](https://user-images.githubusercontent.com/42738868/49499083-2043df00-f893-11e8-8b0c-107fad8b11da.jpg)
 
 
-*Stepper motor- NEMA 17:
+* Stepper motor- NEMA 17:
 NEMA 17 stepper motor is a stepper motor type specified by NEMA. NEMA 17 steppers have a 1.7 x 1.7 inch faceplate. NEMA 17 steppers have usually more torque than the smaller variants, such as NEMA 14. NEMA 17 steppers are commonly used in 3D-printers.
 
 ![stepper motor](https://user-images.githubusercontent.com/42738868/49499394-ecb58480-f893-11e8-932f-477622c211f4.jpg)
 
 
-*CLAMP:
+* CLAMP:
 A clamp is a fastening device used to hold or secure objects tightly together to prevent movement or separation through the application of inward pressure.There are many types of clamps available for many different purposes. Some are temporary, as used to position components while fixing them together, others are intended to be permanent.  A physical clamp of this type is also used to refer to an obscure investment banking term; notably "fund clamps." 
 
 ![clamp](https://user-images.githubusercontent.com/42738868/49504214-39eb2380-f89f-11e8-8149-8ebaed8027a9.jpg)
