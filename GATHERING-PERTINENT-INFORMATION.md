@@ -68,7 +68,7 @@ fig-4. Motor[9]
 
 * L298N Motor driver: The L298N is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage , high current dual full-bridge driver de-signed to accept standard TTL logic level sand drive inductive loads such as relays, solenoids, DC and stepping motors. Two enable inputs are provided to enable or disable the device independently of the in-put signals .The emitters of the lower transistors of each bridge are connected together rand the corresponding external terminal can be used for the connection of an external sensing resistor. An additional Supply input is provided so that the logic works at a lower voltage.
 
-https://user-images.githubusercontent.com/42738868/49497799-4c5d6100-f88f-11e8-9b85-b11cfd115e54.jpg
+![](https://user-images.githubusercontent.com/42738868/49497799-4c5d6100-f88f-11e8-9b85-b11cfd115e54.jpg)
 
 
 
