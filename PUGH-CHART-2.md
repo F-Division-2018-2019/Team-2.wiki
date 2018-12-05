@@ -42,11 +42,11 @@ The best design selected is Design 2.
 
 |DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------|---------|-----------|-------------|
-|1|Safety||||
-||Ease of use||||
-||Precision||||
-||Use of standard parts||||
-||Cost||||
+|1|Safety|0|||
+||Ease of use|0|||
+||Precision|-3|||
+||Use of standard parts|0|||
+||Cost|+6|||
 
 
 
