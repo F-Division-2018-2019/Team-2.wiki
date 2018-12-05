@@ -86,13 +86,7 @@ It is simply a device contains a circuit that converts 220–110V AC to 12 V DC.
 
 
 ![adapter](https://user-images.githubusercontent.com/42738868/49499083-2043df00-f893-11e8-8b0c-107fad8b11da.jpg)
-
-
-* Stepper motor- NEMA 17:
-NEMA 17 stepper motor is a stepper motor type specified by NEMA. NEMA 17 steppers have a 1.7 x 1.7 inch faceplate. NEMA 17 steppers have usually more torque than the smaller variants, such as NEMA 14. NEMA 17 steppers are commonly used in 3D-printers.
-
-![stepper motor](https://user-images.githubusercontent.com/42738868/49499394-ecb58480-f893-11e8-932f-477622c211f4.jpg)
-
+ 
 
 * CLAMP:
 A clamp is a fastening device used to hold or secure objects tightly together to prevent movement or separation through the application of inward pressure.There are many types of clamps available for many different purposes. Some are temporary, as used to position components while fixing them together, others are intended to be permanent.  A physical clamp of this type is also used to refer to an obscure investment banking term; notably "fund clamps." 
