@@ -191,7 +191,7 @@ our robot.
 
 [8] https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvzVmrQI6Ax4vztjWnl0_Hy0AdOb4s56EXJmRNDNbnGGH_e28B)
 
-[9] https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
+[9] https://aws.robu.in/wp-content/uploads/2015/10/robu-2.jpg
 
 [10] https://c1.staticflickr.com/4/3703/10779491705_3bb256129c_b.jpg)
 
