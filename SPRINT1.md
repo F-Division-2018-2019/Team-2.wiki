@@ -5,7 +5,7 @@
 |2|stepper motor|legth:42mm    Width:31mm||2|--|
 |3|Aurdino|||1|--|
 |4|Base|Metalic|Length:180mm:Width:121mm|1|--|
-|5|Clamps|ar||2|--|
+|5|Clamps| ||2|--|
 |6|Nuts and Bolts|Metals|M2*25mm|16|--|
 |7|Jumper Wires|     |    |   |
 |8|Pully|
