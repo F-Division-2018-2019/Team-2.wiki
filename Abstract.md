@@ -14,6 +14,13 @@
 ## Overcoming of drawbacks by our robot
 The robot is light weighted,to change the colour only pen should be changed and using of timing belt have helped the robot to get attached to the wall.The cost of making this product is less compared to other existing solutions.
 
+## Functions of our product:
+
+1. It moves on xy plot.
+2. It can draw many kinds of pattern like rhombus,zigzag,triangle.
+3. Its patterns can  be controlled on serial monitoer.
+4. It can move in any possible directions.
+
 
 
 
