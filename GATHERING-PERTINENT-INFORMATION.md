@@ -44,8 +44,7 @@ Following parts are required to construct the machine
 * Adapter Power Supply
 * Board Marker Pen
 * Jumper Wires 
-* Lead Weight 
-* Bread board
+* Weight 
 * clamps and bearings.[3]
 
 
