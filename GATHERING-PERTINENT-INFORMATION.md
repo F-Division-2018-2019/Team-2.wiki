@@ -1,4 +1,4 @@
-1. # INTRODUCTION
+ # INTRODUCTION
 The development of service robots became popular recently due to fact that the society needs robots to relax humans from tedious and dangerous jobs.With the help of the robot every process is getting easy.Despite the advances in robotics and its wide spreading applications interior wall painting has shared little in research activities. The painting chemicals can cause hazards to the human painters such as eye and respiratory system problems. Also the nature of painting procedure that requires repeated work and hand rising makes it boring,time and effort consuming. These factors motivate the development of an automated robotic painting system. When construction workers and robots are properly integrated in building tasks,the whole construction process can be better managed and savings in human labour and timing are obtained as a consequence.
 # EXISTING SOLUTIONS FOR THE PROBLEM
 # 1.TAMIR
@@ -163,15 +163,15 @@ our robot.
 # COST ESTIMATION
 |SLNO|NAME OF THE PART|COST|
 |----|----------------|----|
-|1|RC SYSTEM|800|
-|2|AURDINO|150|
-|3|BEARINGS|780|
-|4|SHAFT|50|
+|1|STEPPER MOTOR|800|
+|2|ARDUINO|150|
+|3|SERVO MOTOR|780|
+|4|JUMPER WIRES|50|
 |5|PENS|100|
 |6|DC MOTOR|250|
 |7|CLAMPS|350|
 |8|MOTOR DRIVER|350|
-|9|BATTERY|500|
+|9|ADAPTER|500|
 |10|OTHER EXPENSES|500|
 
 # REFERENCES
