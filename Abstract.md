@@ -21,7 +21,11 @@ The robot is light weighted,to change the colour only pen should be changed and 
 3. Its patterns can  be controlled on serial monitoer.
 4. It can move in any possible directions.
 
+## Advantages:
 
+1. Designs with precision is drawn on the cylindrical object.
+2. Consumes less time as compared to time consumed by human work, hence saves a lot of time.
+3. Makes no mistake in drawing as compared to human work.
 
 
 
