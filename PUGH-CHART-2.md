@@ -52,11 +52,11 @@ The best design selected is Design 2.
 
 |DESIGN NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
 |---------|---------|-----------|-------------|
-|2|Safety||||
-||Ease of use||||
-||Precision||||
-||Use of standard parts||||
-||Cost||||
+|2|Safety|18|safe to use||
+||Ease of use|0|easy to use||
+||Precision|6|precisiced drawing||
+||Use of standard parts|4|parts are easily available||
+||Cost|0|cost is same||
 
 
 | DESIGN NO| OBJECTIVE| SCORE GIVEN|JUSTIFICATION|
