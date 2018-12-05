@@ -4,7 +4,7 @@
 
 2.Ease of use
 
-3.Portability
+3.Precision
 
 4.Use of standard parts
 
@@ -17,7 +17,7 @@
 |----------|---------|
 |safety|9|
 |ease of use|7|
-|portability|3|
+|Precision|3|
 |use of standard parts|4|
 |cost|6|
 
@@ -44,7 +44,7 @@ The best design selected is Design 2.
 |---------|---------|-----------|-------------|
 |1|Safety||||
 ||Ease of use||||
-||Portability||||
+||Precision||||
 ||Use of standard parts||||
 ||Cost||||
 
@@ -54,7 +54,7 @@ The best design selected is Design 2.
 |---------|---------|-----------|-------------|
 |2|Safety||||
 ||Ease of use||||
-||Portability||||
+||Precision||||
 ||Use of standard parts||||
 ||Cost||||
 
@@ -63,7 +63,7 @@ The best design selected is Design 2.
 |----------|----------|------------|-----------|
 |3|Safety|-|-|-|
 ||Ease of use|-|-|-|
-||Portability|-|-|-|
+||Precision|-|-|-|
 ||Use of standard parts|-|-|-|
 ||Cost|-|-|-|
 
