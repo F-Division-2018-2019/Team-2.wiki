@@ -120,6 +120,9 @@ fig-11. Pulley[18]
 * Jumper wires:
 A jump wire (also known as jumper wire, or jumper) is an electrical wire, or group of them in a cable, with a connector or pin at each end (or sometimes without them – simply "tinned"), which is normally used to interconnect the components of a breadboard or other prototype or test circuit, internally or with other equipment or components, without soldering.
 
+![](https://user-images.githubusercontent.com/42738868/49504990-cd712400-f8a0-11e8-886f-da68a5b8907b.jpg)
+
+
 # Direct Solutions
 
  Scribit : Created my MIT Professor Carlo Ratti. Scribit is a small "writing robot" that can draw images and text on any 
