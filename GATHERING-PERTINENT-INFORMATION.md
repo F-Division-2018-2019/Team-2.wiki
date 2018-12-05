@@ -82,6 +82,8 @@ A timing belt, timing chain or cambelt is a part of an internal combustion engin
 
 
 ![timing belt](https://user-images.githubusercontent.com/42738868/49498734-0d7cda80-f892-11e8-91e7-b1648688e7e6.jpg)
+
+
 *ADAPTER:
 It is simply a device contains a circuit that converts 220–110V AC to 12 V DC.A 12V (12 Volt) adapter is a certain power supply that could be plugged into the utility socket, at 110–220 volts AC, and provide 12 V output
 
