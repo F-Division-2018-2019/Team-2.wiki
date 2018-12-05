@@ -62,6 +62,12 @@ Following parts are required to construct the machine
 
 fig-4. Motor[9]
 
+* Arduino UNO : The Arduino UNO is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.The board has 14 Digital pins, 6 Analog pins, and programmable with the Arduino IDE (Integrated Development Environment) via a type B USB cable.It can be powered by a USB cable or by an external 9 volt battery, though it accepts voltages between 7 and 20 volts. It is also similar to the Arduino Nano and Leonardo
+
+![](https://user-images.githubusercontent.com/42738868/49497053-73b32e80-f88d-11e8-999a-2a747183dd44.jpg
+
+* L298N Motor driver: The L298N is an integrated monolithic circuit in a 15- lead Multiwatt and PowerSO20 packages. It is a high voltage , high current dual full-bridge driver de-signed to accept standard TTL logic level sand drive inductive loads such as relays, solenoids, DC and stepping motors. Two enable inputs are provided to enable or disable the device independently of the in-put signals .The emitters of the lower transistors of each bridge are connected together rand the corresponding external terminal can be used for the connection of an external sensing resistor. An additional Supply input is provided so that the logic works at a lower voltage
+
 
 * Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
