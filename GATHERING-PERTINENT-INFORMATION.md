@@ -125,7 +125,7 @@ fig-10.- Battery[15]
 
  Pulley is a wheel with a groove along its edge for holding a rope. It is a simple machine that helps to change the direction and point of application of a pulling force. Pulleys are usually used in sets designed to reduce the amount of force needed to lift a load. The magnitude of the force is reduced,but must act through finger distance. Pulleys can be found in many different applications around us. Not only are they used for the obvious lifting of objects, such a away cranes, but they are also used in modern automobiles and airplanes. Pulleys are also essential for most machines in some form or other
 
-![](https://images-na.ssl-images-amazon.com/images/I/415E3pOx6kL.jpg)
+![](https://user-images.githubusercontent.com/42738868/49500774-71ee6880-f897-11e8-8d25-aadc22bdb116.jpg)
 
 fig-11. Pulley[18]
 
