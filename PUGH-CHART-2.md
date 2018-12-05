@@ -17,7 +17,7 @@
 |----------|---------|
 |safety|9|
 |ease of use|7|
-|portability|4|
+|portability|3|
 |use of standard parts|4|
 |cost|6|
 
