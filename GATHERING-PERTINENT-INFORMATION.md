@@ -69,7 +69,7 @@ fig-3. Wheels[8]
            other motors. The motion of a C motors is controlled using a DC drive. DC drive changes the speed and direction 
            of the motion of the motor. It is used to drive gearbox. There are 2 motors used.
 
-![](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
+![](https://aws.robu.in/wp-content/uploads/2015/10/robu-2.jpg)
 
 fig-4. Motor[9]
 
