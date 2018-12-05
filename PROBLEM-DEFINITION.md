@@ -104,4 +104,4 @@ Design a  machine which should write efficiently,be user friendly,must be as sma
 
 ##  Problem Definition Version 1.3
 
- Design a  machine which should write efficiently,be user friendly,must be as small as possible.The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen.The machine should function automatically, it should indicate the process of start,should do any kind of design, and should move in xy plot.
+ Design a  machine which should write efficiently,be user friendly,must be as small as possible.The machine must be constructed within 4000/-rs , should work for a minimum of 3hrs continuously and machine should use only one pen.The machine should function automatically, it should indicate the process of start,should do many kind of design, and should move in xy plot.
