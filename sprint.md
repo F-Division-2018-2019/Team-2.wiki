@@ -7,3 +7,9 @@
 ## FLOW CHART
 
 ![](https://user-images.githubusercontent.com/42735732/49506101-38bbf580-f8a3-11e8-820c-114a9e4e75f7.png)
+
+
+## BUILDING PHASE:
+
+Two dc motor of 100rpm are fixed on a wodden board(which represents the wall)
+ 
