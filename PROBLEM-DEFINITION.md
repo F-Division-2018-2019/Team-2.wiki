@@ -96,9 +96,7 @@ Design a  machine which should write efficiently,be user friendly,must be as sma
 
 3.The machine should do many kinds of design.
 
-
-
-5.The machine should move in xy plot.
+4.The machine should move in xy plot.
 
 
 
