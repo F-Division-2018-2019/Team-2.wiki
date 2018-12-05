@@ -82,8 +82,11 @@ A timing belt, timing chain or cambelt is a part of an internal combustion engin
 
 
 ![timing belt](https://user-images.githubusercontent.com/42738868/49498734-0d7cda80-f892-11e8-91e7-b1648688e7e6.jpg)
+*ADAPTER:
+It is simply a device contains a circuit that converts 220–110V AC to 12 V DC.A 12V (12 Volt) adapter is a certain power supply that could be plugged into the utility socket, at 110–220 volts AC, and provide 12 V output
 
 
+![adapter](https://user-images.githubusercontent.com/42738868/49499083-2043df00-f893-11e8-8b0c-107fad8b11da.jpg)
 
 * Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
