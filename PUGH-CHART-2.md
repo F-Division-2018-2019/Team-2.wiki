@@ -30,7 +30,7 @@
 |Ease of use|||Datum|
 |Portability|||Datum|
 |Use of standard parts|||Datum|
-|Cost||||
+|Cost|||Datum|
 |+ Score||||
 |-Score||||
 |Total||||
