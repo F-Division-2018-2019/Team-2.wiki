@@ -26,10 +26,10 @@
 
 |OBJECTIVES| DESIGN IDEA 1| DESIGN IDEA 2| DESIGN IDEA 3|
 |----------|--------------|--------------|--------------|
-|Safety||||
-|Ease of use||||
-|Portability||||
-|Use of standard parts||||
+|Safety|||Datum|
+|Ease of use|||Datum|
+|Portability|||Datum|
+|Use of standard parts|||Datum|
 |Cost||||
 |+ Score||||
 |-Score||||
