@@ -23,7 +23,7 @@ The robot is light weighted,to change the colour only pen should be changed and 
 
 ## Advantages:
 
-1. Designs with precision is drawn on the cylindrical object.
+1. Designs with precision is drawn.
 2. Consumes less time as compared to time consumed by human work, hence saves a lot of time.
 3. Makes no mistake in drawing as compared to human work.
 
