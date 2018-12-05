@@ -34,6 +34,20 @@ Spray painting machine works on electricity it is used to paint cars,small porti
 # PARTS OF THE MACHINE
 
 Following parts are required to construct the machine
+Arduino Board -- http://bit.ly/2xt9MVk
+L293D Motor Shield -- http://bit.ly/2H7vmy9
+L293D Motor IC -- http://bit.ly/2J4N3jD
+17 Stepper Motor -- http://bit.ly/2J0xqhf
+Servo Motor -- http://bit.ly/2JfGtuj
+GT2 Pulley 16 Teeth Set -- http://bit.ly/2H9DoXq
+GT2 Rubber Belt (5M) -- http://bit.ly/2Lfc0tJ
+DC Power Supply -- http://bit.ly/2sotn4i
+Adapter Power Supply -- http://bit.ly/2syTLHA
+Board Marker Pen -- https://goo.gl/vP6jkm
+Jumper Wires -- http://bit.ly/2J6de9E
+Lead Weight -- https://goo.gl/vP6jkm
+Anet® A8 3D Printer -- http://bit.ly/2J18Ahn
+
 * Frame stand
 * Wheels
 * DC Motor
