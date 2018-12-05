@@ -28,8 +28,8 @@
 |----------|--------------|--------------|--------------|
 |Safety|0|++|Datum|
 |Ease of use|0|0|Datum|
-|Precision|+|++|Datum|
-|Use of standard parts|||Datum|
+|Precision|-|++|Datum|
+|Use of standard parts|0|+|Datum|
 |Cost|-|0|Datum|
 |+ Score||||
 |-Score||||
