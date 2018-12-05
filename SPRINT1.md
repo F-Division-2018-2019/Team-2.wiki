@@ -7,3 +7,4 @@
 |4|Base|Metalic|Length:180mm:Width:121mm|1|--|
 |5|Clamps|ar||2|--|
 |6|Nuts and Bolts|Metals|M2*25mm|16|--|
+|7|Jumper Wires|     |    |   |
