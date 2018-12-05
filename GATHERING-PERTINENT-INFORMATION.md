@@ -111,7 +111,7 @@ fig-8. Shaft[13]
 * Bearing : It is a part of machine that allows one part rotate over another or move in contact with another part it has 
            little friction as possible. Ball bearings are used.
 
-![](https://www.publicdomainpictures.net/pictures/250000/velka/ball-bearing.jpg)
+![](https://user-images.githubusercontent.com/42738868/49501119-2b4d3e00-f898-11e8-9a60-46281d49f61d.jpg)
 
 fig- 9. Bearing[14]
 
