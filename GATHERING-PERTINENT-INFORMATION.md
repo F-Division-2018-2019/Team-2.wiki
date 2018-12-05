@@ -70,7 +70,8 @@ fig-4. Motor[9]
 
 ![](https://user-images.githubusercontent.com/42738868/49497799-4c5d6100-f88f-11e8-9b85-b11cfd115e54.jpg)
 
-
+*SERVO MOTOR
+![servo motor](https://user-images.githubusercontent.com/42738868/49498313-a6125b00-f890-11e8-8250-836c6dfeb0dc.jpg)
 
 
 * Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
