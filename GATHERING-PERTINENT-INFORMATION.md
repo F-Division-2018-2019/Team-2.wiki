@@ -87,6 +87,10 @@ It is simply a device contains a circuit that converts 220–110V AC to 12 V DC.
 
 
 ![adapter](https://user-images.githubusercontent.com/42738868/49499083-2043df00-f893-11e8-8b0c-107fad8b11da.jpg)
+*STEPPER MOTOR NEMA 17:
+NEMA 17 stepper motor is a stepper motor type specified by NEMA. NEMA 17 steppers have a 1.7 x 1.7 inch faceplate. NEMA 17 steppers have usually more torque than the smaller variants, such as NEMA 14. NEMA 17 steppers are commonly used in 3D-printers.
+![stepper motor](https://user-images.githubusercontent.com/42738868/49499394-ecb58480-f893-11e8-932f-477622c211f4.jpg)
+
 
 * Gears: It is used for transmitting power and motion from one shaft to another shaft. worm and worm wheel is used for 
             reduction of speed.
