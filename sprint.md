@@ -11,5 +11,5 @@
 
 ## BUILDING PHASE:
 
-Two dc motor of 100rpm are fixed on a wodden board(which represents the wall)
+Two dc motor of 100rpm are fixed on a wodden board(which represents the wall).Using aurdino and L298N motor driver connections are made as shown in the figure [1] 
  
