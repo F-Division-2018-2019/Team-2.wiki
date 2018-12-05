@@ -5,3 +5,5 @@
 
 
 ## FLOW CHART
+
+![](https://user-images.githubusercontent.com/42735732/49506101-38bbf580-f8a3-11e8-820c-114a9e4e75f7.png)
