@@ -18,7 +18,7 @@ figure[1]
 ### BILL OF MATERIALS
 |Si.No|Part Name|Materials with which the part is made up of|Description about part|Quantity requried|Fabrication process if needed|
 |-----|---------|-------------------------------------------|----------------------|-----------------|----------------------------|
-|1|Bace|Wood|2 ft Width,2 cm thickness,8 cm breadth|1|cutting|
+|1|Base|Wood|2 ft Width,2 cm thickness,8 cm breadth|1|cutting|
 |2|DC MOtor|--|--|2|--|
 |3|Clamps|Metals|--|2|--|
 |4|Nuts and Bolts|Metals|M2x25mm|16|--|
