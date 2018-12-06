@@ -10,7 +10,9 @@ figure[1]
 
 ![](https://user-images.githubusercontent.com/42735732/49506101-38bbf580-f8a3-11e8-820c-114a9e4e75f7.png)
 
+## 3D MODELLING:
 
+https://user-images.githubusercontent.com/42735732/49559169-e2e35e00-f933-11e8-89c8-b69852ff173f.png
 
 
 ### BILL OF MATERIALS
