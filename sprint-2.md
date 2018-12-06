@@ -29,3 +29,7 @@ to change the pattern serial monitor is used.
 ## TESTING PHASE:
 
 After uploading we tested many patterns and it was sucessfull
+
+
+This is how our project works
+https://youtu.be/-Ap0ZW6m32o
