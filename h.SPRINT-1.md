@@ -26,7 +26,7 @@ figure[1]
 
 ## BUILDING PHASE:
 
-Two dc motor of 100rpm are fixed on a wodden board(which represents the wall).Using aurdino and L298N motor driver connections are made as shown in the figure [1].Finally the main part(gondala) is connected to the pulley of the motors through timing belt. 
+Two dc motor of 10rpm are fixed on a wodden board(which represents the wall).Using aurdino and L298N motor driver connections are made as shown in the figure [1].Finally the main part(gondala) is connected to the pulley of the motors through timing belt. 
 
 ## TESTING PHASE:
 
